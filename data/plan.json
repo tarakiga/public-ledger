@@ -1,0 +1,1450 @@
+{
+  "version": 2,
+  "revisions": [
+    {
+      "version": 1,
+      "date": "2021-11-03",
+      "note": "Appeal plan as published.",
+      "file": "data/history/plan.v1.json"
+    },
+    {
+      "version": 2,
+      "date": "2022-04-01",
+      "note": "Moved 6 million of the food line from Kenya to Somalia after the March assessment. Line totals and the amount sought are unchanged.",
+      "file": null
+    }
+  ],
+  "source": "Appeal plan as published on 3 November 2021. Figures for the ten largest country plans are as published; the split across the other 33 countries is invented.",
+  "budget_lines": [
+    {
+      "key": "food",
+      "plan_amount": 350000000000
+    },
+    {
+      "key": "cash",
+      "plan_amount": 200000000000
+    },
+    {
+      "key": "country",
+      "plan_amount": 70000000000
+    },
+    {
+      "key": "global",
+      "plan_amount": 40000000000
+    }
+  ],
+  "countries": [
+    {
+      "code": "COD",
+      "name": "DR Congo",
+      "region": "SA",
+      "people_in_need": 6729000,
+      "plan_full_cost": 23150000000,
+      "context_tags": [
+        "conflict",
+        "access"
+      ],
+      "context_note": "Lowest planned cost per person in the top ten. The plan covers a very large caseload with partial rations and shorter assistance periods, so less is spent per person, not because delivery is cheap.",
+      "plan_note": null
+    },
+    {
+      "code": "AFG",
+      "name": "Afghanistan",
+      "region": "SECA",
+      "people_in_need": 5500000,
+      "plan_full_cost": 46940000000,
+      "context_tags": [
+        "conflict",
+        "landlocked"
+      ],
+      "context_note": "Landlocked, with winter pre-positioning needed before mountain roads close.",
+      "plan_note": null
+    },
+    {
+      "code": "YEM",
+      "name": "Yemen",
+      "region": "MENA",
+      "people_in_need": 5105000,
+      "plan_full_cost": 123280000000,
+      "context_tags": [
+        "conflict",
+        "access",
+        "import"
+      ],
+      "context_note": "Highest planned cost per person. Almost all food is imported through contested ports, rations are close to full for twelve months, and fuel and escorts add to every tonne moved.",
+      "plan_note": null
+    },
+    {
+      "code": "ETH",
+      "name": "Ethiopia",
+      "region": "EA",
+      "people_in_need": 4733000,
+      "plan_full_cost": 60350000000,
+      "context_tags": [
+        "conflict",
+        "landlocked",
+        "access"
+      ],
+      "context_note": "Landlocked. Access to the north depends on negotiated convoys and airlift.",
+      "plan_note": null
+    },
+    {
+      "code": "SDN",
+      "name": "Sudan",
+      "region": "EA",
+      "people_in_need": 2697000,
+      "plan_full_cost": 45310000000,
+      "context_tags": [
+        "conflict",
+        "economic"
+      ],
+      "context_note": "Currency instability raises the cost of local purchase and cash transfers.",
+      "plan_note": null
+    },
+    {
+      "code": "SSD",
+      "name": "South Sudan",
+      "region": "EA",
+      "people_in_need": 2521000,
+      "plan_full_cost": 63720000000,
+      "context_tags": [
+        "conflict",
+        "landlocked",
+        "access",
+        "flood"
+      ],
+      "context_note": "Landlocked with seasonal flooding. A large share of food moves by river barge and airdrop, the most expensive delivery modes.",
+      "plan_note": null
+    },
+    {
+      "code": "VEN",
+      "name": "Venezuela",
+      "region": "LAC",
+      "people_in_need": 2300000,
+      "plan_full_cost": 6530000000,
+      "context_tags": [
+        "economic"
+      ],
+      "context_note": "Plan is food only (school-based meals), which keeps cost per person low.",
+      "plan_note": null
+    },
+    {
+      "code": "HTI",
+      "name": "Haiti",
+      "region": "LAC",
+      "people_in_need": 1338000,
+      "plan_full_cost": 3220000000,
+      "context_tags": [
+        "island",
+        "insecurity"
+      ],
+      "context_note": "Small planned budget relative to caseload. Short assistance periods.",
+      "plan_note": null
+    },
+    {
+      "code": "SYR",
+      "name": "Syria",
+      "region": "MENA",
+      "people_in_need": 1273000,
+      "plan_full_cost": 50960000000,
+      "context_tags": [
+        "conflict",
+        "access"
+      ],
+      "context_note": "Cross-line and cross-border delivery with high security and fuel costs.",
+      "plan_note": null
+    },
+    {
+      "code": "PAK",
+      "name": "Pakistan",
+      "region": "SECA",
+      "people_in_need": 991000,
+      "plan_full_cost": 4210000000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": "Short, targeted lean-season assistance.",
+      "plan_note": null
+    },
+    {
+      "code": "HND",
+      "name": "Honduras",
+      "region": "LAC",
+      "people_in_need": 534000,
+      "plan_full_cost": 12601500000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "GTM",
+      "name": "Guatemala",
+      "region": "LAC",
+      "people_in_need": 533000,
+      "plan_full_cost": 11320200000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "SLV",
+      "name": "El Salvador",
+      "region": "LAC",
+      "people_in_need": 213000,
+      "plan_full_cost": 4509500000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "NIC",
+      "name": "Nicaragua",
+      "region": "LAC",
+      "people_in_need": 213000,
+      "plan_full_cost": 5042400000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "SOM",
+      "name": "Somalia",
+      "region": "EA",
+      "people_in_need": 882000,
+      "plan_full_cost": 31820700000,
+      "context_tags": [
+        "conflict",
+        "drought",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "KEN",
+      "name": "Kenya",
+      "region": "EA",
+      "people_in_need": 490000,
+      "plan_full_cost": 9839900000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "UGA",
+      "name": "Uganda",
+      "region": "EA",
+      "people_in_need": 196000,
+      "plan_full_cost": 3723800000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "BDI",
+      "name": "Burundi",
+      "region": "EA",
+      "people_in_need": 147000,
+      "plan_full_cost": 3161800000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "DJI",
+      "name": "Djibouti",
+      "region": "EA",
+      "people_in_need": 49000,
+      "plan_full_cost": 1280000000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "MDG",
+      "name": "Madagascar",
+      "region": "SA",
+      "people_in_need": 488000,
+      "plan_full_cost": 15161200000,
+      "context_tags": [
+        "drought",
+        "island"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "MOZ",
+      "name": "Mozambique",
+      "region": "SA",
+      "people_in_need": 488000,
+      "plan_full_cost": 13950900000,
+      "context_tags": [
+        "conflict",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "ZWE",
+      "name": "Zimbabwe",
+      "region": "SA",
+      "people_in_need": 571000,
+      "plan_full_cost": 12165800000,
+      "context_tags": [
+        "landlocked",
+        "economic"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "MWI",
+      "name": "Malawi",
+      "region": "SA",
+      "people_in_need": 244000,
+      "plan_full_cost": 4621000000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "ZMB",
+      "name": "Zambia",
+      "region": "SA",
+      "people_in_need": 244000,
+      "plan_full_cost": 4621000000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "AGO",
+      "name": "Angola",
+      "region": "SA",
+      "people_in_need": 325000,
+      "plan_full_cost": 7742600000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "TZA",
+      "name": "Tanzania",
+      "region": "SA",
+      "people_in_need": 163000,
+      "plan_full_cost": 3096800000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "LSO",
+      "name": "Lesotho",
+      "region": "SA",
+      "people_in_need": 81000,
+      "plan_full_cost": 1720300000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "SWZ",
+      "name": "Eswatini",
+      "region": "SA",
+      "people_in_need": 65000,
+      "plan_full_cost": 1380500000,
+      "context_tags": [
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "NAM",
+      "name": "Namibia",
+      "region": "SA",
+      "people_in_need": 65000,
+      "plan_full_cost": 1538800000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "NGA",
+      "name": "Nigeria",
+      "region": "WCA",
+      "people_in_need": 684000,
+      "plan_full_cost": 19431100000,
+      "context_tags": [
+        "conflict",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "BFA",
+      "name": "Burkina Faso",
+      "region": "WCA",
+      "people_in_need": 380000,
+      "plan_full_cost": 12634100000,
+      "context_tags": [
+        "conflict",
+        "landlocked",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "NER",
+      "name": "Niger",
+      "region": "WCA",
+      "people_in_need": 304000,
+      "plan_full_cost": 8663400000,
+      "context_tags": [
+        "conflict",
+        "landlocked"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "MLI",
+      "name": "Mali",
+      "region": "WCA",
+      "people_in_need": 266000,
+      "plan_full_cost": 8843800000,
+      "context_tags": [
+        "conflict",
+        "landlocked",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "TCD",
+      "name": "Chad",
+      "region": "WCA",
+      "people_in_need": 228000,
+      "plan_full_cost": 7061300000,
+      "context_tags": [
+        "landlocked",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "CMR",
+      "name": "Cameroon",
+      "region": "WCA",
+      "people_in_need": 228000,
+      "plan_full_cost": 5956100000,
+      "context_tags": [
+        "conflict"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "CAF",
+      "name": "Central African Republic",
+      "region": "WCA",
+      "people_in_need": 266000,
+      "plan_full_cost": 10171100000,
+      "context_tags": [
+        "conflict",
+        "landlocked",
+        "access"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "SLE",
+      "name": "Sierra Leone",
+      "region": "WCA",
+      "people_in_need": 114000,
+      "plan_full_cost": 2159000000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "LBR",
+      "name": "Liberia",
+      "region": "WCA",
+      "people_in_need": 76000,
+      "plan_full_cost": 1624400000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "MRT",
+      "name": "Mauritania",
+      "region": "WCA",
+      "people_in_need": 76000,
+      "plan_full_cost": 1799100000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "GIN",
+      "name": "Guinea",
+      "region": "WCA",
+      "people_in_need": 76000,
+      "plan_full_cost": 1443900000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "SEN",
+      "name": "Senegal",
+      "region": "WCA",
+      "people_in_need": 76000,
+      "plan_full_cost": 1434800000,
+      "context_tags": [
+        "drought"
+      ],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "TGO",
+      "name": "Togo",
+      "region": "WCA",
+      "people_in_need": 38000,
+      "plan_full_cost": 719600000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "BEN",
+      "name": "Benin",
+      "region": "WCA",
+      "people_in_need": 38000,
+      "plan_full_cost": 719600000,
+      "context_tags": [],
+      "context_note": null,
+      "plan_note": "This country is not in the published top ten, so its plan figures are an invented split of the \"33 other countries\" line. The cash and voucher split is illustrative."
+    },
+    {
+      "code": "GLB",
+      "name": "Global (not country-specific)",
+      "region": "GLB",
+      "kind": "global"
+    }
+  ],
+  "rows": [
+    {
+      "country": "COD",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 9739000000
+    },
+    {
+      "country": "COD",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 6247700000
+    },
+    {
+      "country": "COD",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 3364100000
+    },
+    {
+      "country": "COD",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 2417700000
+    },
+    {
+      "country": "AFG",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 31577300000
+    },
+    {
+      "country": "AFG",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 4832500000
+    },
+    {
+      "country": "AFG",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 2602100000
+    },
+    {
+      "country": "AFG",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 5045200000
+    },
+    {
+      "country": "YEM",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 65663700000
+    },
+    {
+      "country": "YEM",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 24129400000
+    },
+    {
+      "country": "YEM",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 12992800000
+    },
+    {
+      "country": "YEM",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 13041700000
+    },
+    {
+      "country": "ETH",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 46359700000
+    },
+    {
+      "country": "ETH",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 3687800000
+    },
+    {
+      "country": "ETH",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 6556100000
+    },
+    {
+      "country": "SDN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 24869300000
+    },
+    {
+      "country": "SDN",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 8381400000
+    },
+    {
+      "country": "SDN",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 4513100000
+    },
+    {
+      "country": "SDN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 4802100000
+    },
+    {
+      "country": "SSD",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 42980900000
+    },
+    {
+      "country": "SSD",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 6483600000
+    },
+    {
+      "country": "SSD",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 3491100000
+    },
+    {
+      "country": "SSD",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 6850100000
+    },
+    {
+      "country": "VEN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 5407800000
+    },
+    {
+      "country": "VEN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 714100000
+    },
+    {
+      "country": "HTI",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1233900000
+    },
+    {
+      "country": "HTI",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 1459900000
+    },
+    {
+      "country": "HTI",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 334900000
+    },
+    {
+      "country": "SYR",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 31792600000
+    },
+    {
+      "country": "SYR",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 6894900000
+    },
+    {
+      "country": "SYR",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 3712700000
+    },
+    {
+      "country": "SYR",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 5447100000
+    },
+    {
+      "country": "PAK",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 2078700000
+    },
+    {
+      "country": "PAK",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 1434600000
+    },
+    {
+      "country": "PAK",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 443400000
+    },
+    {
+      "country": "HND",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 3200400000
+    },
+    {
+      "country": "HND",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 7373000000
+    },
+    {
+      "country": "HND",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1290600000
+    },
+    {
+      "country": "GTM",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 2875000000
+    },
+    {
+      "country": "GTM",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 6623300000
+    },
+    {
+      "country": "GTM",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1159400000
+    },
+    {
+      "country": "SLV",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 766000000
+    },
+    {
+      "country": "SLV",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 3025000000
+    },
+    {
+      "country": "SLV",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 457200000
+    },
+    {
+      "country": "NIC",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1702100000
+    },
+    {
+      "country": "NIC",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 2520800000
+    },
+    {
+      "country": "NIC",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 521500000
+    },
+    {
+      "country": "SOM",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 8529100000,
+      "note": "Changed in plan revision 2."
+    },
+    {
+      "country": "SOM",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 18266800000
+    },
+    {
+      "country": "SOM",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 3197600000
+    },
+    {
+      "country": "KEN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 2924000000,
+      "note": "Changed in plan revision 2."
+    },
+    {
+      "country": "KEN",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 5219100000
+    },
+    {
+      "country": "KEN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1079800000
+    },
+    {
+      "country": "UGA",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1566300000
+    },
+    {
+      "country": "UGA",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 1546400000
+    },
+    {
+      "country": "UGA",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 388900000
+    },
+    {
+      "country": "BDI",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1850200000
+    },
+    {
+      "country": "BDI",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 782900000
+    },
+    {
+      "country": "BDI",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 336400000
+    },
+    {
+      "country": "DJI",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 538400000
+    },
+    {
+      "country": "DJI",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 531600000
+    },
+    {
+      "country": "DJI",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 133600000
+    },
+    {
+      "country": "MDG",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 8871800000
+    },
+    {
+      "country": "MDG",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 3753900000
+    },
+    {
+      "country": "MDG",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1613500000
+    },
+    {
+      "country": "MOZ",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 7019300000
+    },
+    {
+      "country": "MOZ",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 4620300000
+    },
+    {
+      "country": "MOZ",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1470800000
+    },
+    {
+      "country": "ZWE",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 4106600000
+    },
+    {
+      "country": "ZWE",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 6081900000
+    },
+    {
+      "country": "ZWE",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1258300000
+    },
+    {
+      "country": "MWI",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1559800000
+    },
+    {
+      "country": "MWI",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 2310100000
+    },
+    {
+      "country": "MWI",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 478000000
+    },
+    {
+      "country": "ZMB",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1559800000
+    },
+    {
+      "country": "ZMB",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 2310100000
+    },
+    {
+      "country": "ZMB",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 478000000
+    },
+    {
+      "country": "AGO",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 3895600000
+    },
+    {
+      "country": "AGO",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 2564200000
+    },
+    {
+      "country": "AGO",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 816300000
+    },
+    {
+      "country": "TZA",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 1302500000
+    },
+    {
+      "country": "TZA",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 1286100000
+    },
+    {
+      "country": "TZA",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 323400000
+    },
+    {
+      "country": "LSO",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 436900000
+    },
+    {
+      "country": "LSO",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 1006500000
+    },
+    {
+      "country": "LSO",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 176200000
+    },
+    {
+      "country": "SWZ",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 350600000
+    },
+    {
+      "country": "SWZ",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 807700000
+    },
+    {
+      "country": "SWZ",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 141400000
+    },
+    {
+      "country": "NAM",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 519400000
+    },
+    {
+      "country": "NAM",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 769300000
+    },
+    {
+      "country": "NAM",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 159200000
+    },
+    {
+      "country": "NGA",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 6559000000
+    },
+    {
+      "country": "NGA",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 9713900000
+    },
+    {
+      "country": "NGA",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 2009800000
+    },
+    {
+      "country": "BFA",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 5314100000
+    },
+    {
+      "country": "BFA",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 5246700000
+    },
+    {
+      "country": "BFA",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1319400000
+    },
+    {
+      "country": "NER",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 3643900000
+    },
+    {
+      "country": "NER",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 3597700000
+    },
+    {
+      "country": "NER",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 904800000
+    },
+    {
+      "country": "MLI",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 3719800000
+    },
+    {
+      "country": "MLI",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 3672700000
+    },
+    {
+      "country": "MLI",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 923600000
+    },
+    {
+      "country": "TCD",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 3552800000
+    },
+    {
+      "country": "TCD",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 2338600000
+    },
+    {
+      "country": "TCD",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 744500000
+    },
+    {
+      "country": "CMR",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 2505200000
+    },
+    {
+      "country": "CMR",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 2473400000
+    },
+    {
+      "country": "CMR",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 622000000
+    },
+    {
+      "country": "CAF",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 5951700000
+    },
+    {
+      "country": "CAF",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 2518400000
+    },
+    {
+      "country": "CAF",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 1082500000
+    },
+    {
+      "country": "SLE",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 728800000
+    },
+    {
+      "country": "SLE",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 1079300000
+    },
+    {
+      "country": "SLE",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 223300000
+    },
+    {
+      "country": "LBR",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 683200000
+    },
+    {
+      "country": "LBR",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 674600000
+    },
+    {
+      "country": "LBR",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 169700000
+    },
+    {
+      "country": "MRT",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 607300000
+    },
+    {
+      "country": "MRT",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 899400000
+    },
+    {
+      "country": "MRT",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 186100000
+    },
+    {
+      "country": "GIN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 607300000
+    },
+    {
+      "country": "GIN",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 599700000
+    },
+    {
+      "country": "GIN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 150800000
+    },
+    {
+      "country": "SEN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 364400000
+    },
+    {
+      "country": "SEN",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 839500000
+    },
+    {
+      "country": "SEN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 146900000
+    },
+    {
+      "country": "TGO",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 242900000
+    },
+    {
+      "country": "TGO",
+      "budget_line": "cash",
+      "modality": "cash",
+      "amount": 359700000
+    },
+    {
+      "country": "TGO",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 74500000
+    },
+    {
+      "country": "BEN",
+      "budget_line": "food",
+      "modality": "food",
+      "amount": 242900000
+    },
+    {
+      "country": "BEN",
+      "budget_line": "cash",
+      "modality": "voucher",
+      "amount": 359700000
+    },
+    {
+      "country": "BEN",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 74500000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "country",
+      "modality": "ops",
+      "amount": 235100000,
+      "note": "Rounding difference in the published plan"
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Supply lines and aviation",
+      "amount": 11800000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Management and administration",
+      "amount": 9200000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Freight contracting",
+      "amount": 4600000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Hunger monitoring and assessment",
+      "amount": 3800000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "IT and data systems",
+      "amount": 3140000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Independent audit and evaluation",
+      "amount": 2400000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Risk management",
+      "amount": 2100000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Regional bureaux",
+      "amount": 2000000000
+    },
+    {
+      "country": "GLB",
+      "budget_line": "global",
+      "modality": "ops",
+      "programme": "Public Ledger (this system)",
+      "amount": 960000000,
+      "highlight": true,
+      "note": "The cost of publishing this record is itself overhead and is shown here."
+    }
+  ]
+}

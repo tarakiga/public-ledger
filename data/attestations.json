@@ -1,0 +1,57 @@
+[
+  {
+    "id": "ATT-001",
+    "date": "2022-02-14",
+    "attestor": "Three Rivers Assurance",
+    "scope": "Receipts, all donors, January",
+    "sample_size": "All receipts to date against bank statements",
+    "finding": "No exceptions.",
+    "management_response": "None required.",
+    "response_overdue": false,
+    "signed_root": "2c0e47b87478700220c6d078af03ae36f686de869bfe84afeee69b9452133b41"
+  },
+  {
+    "id": "ATT-002",
+    "date": "2022-03-20",
+    "attestor": "Fieldmark Monitoring",
+    "scope": "Food deliveries, Eastern Africa",
+    "sample_size": "12 distributions, 3 countries, household spot checks",
+    "finding": "2 of 12 distributions served fewer households than reported (variance 6% and 11%).",
+    "management_response": "Accepted. A dispute was opened on both entries pending a re-count.",
+    "response_overdue": false,
+    "signed_root": "826fc0d6e03e7a3e9456dbaf2b374d57359340be8dbb431b9c94c1288121e77f"
+  },
+  {
+    "id": "ATT-003",
+    "date": "2022-04-14",
+    "attestor": "Tallis Verification Group",
+    "scope": "Cash transfers, West and Central Africa",
+    "sample_size": "1,900 recipient call-backs across 5 provider cycles",
+    "finding": "94% of sampled recipients confirmed the full amount. 4% reported agent fees not in the fee schedule.",
+    "management_response": "Provider notified. Fee complaint line opened. Follow-up sample due next quarter.",
+    "response_overdue": false,
+    "signed_root": "52147c2b720a03f14fc1008257bc10580538d4593c5343e885abc097feebd3d0"
+  },
+  {
+    "id": "ATT-004",
+    "date": "2022-05-02",
+    "attestor": "Redaction review panel (independent)",
+    "scope": "Quarterly sample of redactions",
+    "sample_size": "60 redacted fields",
+    "finding": "7 of 60 redactions no longer justified and should be lifted. 53 upheld.",
+    "management_response": "Response overdue. 3 of 7 lifted so far; each lift is an entry in the log.",
+    "response_overdue": true,
+    "signed_root": "9bcb697b9963467d60899ecaaf0525831102b5f812dfee82959ddccb7924a18b"
+  },
+  {
+    "id": "ATT-005",
+    "date": "2022-05-19",
+    "attestor": "Three Rivers Assurance",
+    "scope": "Log integrity, full chain",
+    "sample_size": "Entire log recomputed from genesis",
+    "finding": "Chain and all daily roots recompute. One daily root was co-signed by the witness 3 days after it was published, the last day the policy allows.",
+    "management_response": "Accepted. Witness policy kept at one co-signature within 3 days.",
+    "response_overdue": false,
+    "signed_root": "e54af066f7f6881288c566e9df925f105c085fa78a4a5f9855a6dda41f0098d8"
+  }
+]

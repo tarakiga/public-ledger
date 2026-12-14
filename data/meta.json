@@ -1,0 +1,9 @@
+{
+  "format": "v2",
+  "ledger_id": "public-ledger-demo-2022",
+  "dataset": "Synthetic demo dataset (seed 20211103)",
+  "synthetic": true,
+  "as_of": "2022-05-31",
+  "entry_count": 873,
+  "head_hash": "2b574ec4b5716e89fb910e87cbf2872d4132fca14e11939a31e70735ec75f6ae"
+}

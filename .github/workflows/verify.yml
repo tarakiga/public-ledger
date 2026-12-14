@@ -1,0 +1,60 @@
+name: Verify ledger
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  # A live ledger should set this to "--now today", so that a root left without
+  # its witness co-signature becomes a failure once the window has passed.
+  # The demo dataset is frozen in the past, so it verifies against its own as_of date.
+  VERIFY_ARGS: ""
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Tests (test vectors, canonical form, attack cases)
+        run: node tools/test.mjs
+      - name: Verify the ledger
+        run: node tools/verify.mjs $VERIFY_ARGS
+      - name: The pushed ledger must extend the one in the previous commit
+        env:
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          set -eu
+          if [ -z "${BEFORE:-}" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            echo "No previous commit (first push of this branch). Nothing to compare with."
+            exit 0
+          fi
+          if ! git fetch --quiet --no-tags --depth=1 origin "$BEFORE"; then
+            echo "::error::The previous commit $BEFORE could not be fetched (was history force-pushed?). The append-only check cannot run."
+            exit 1
+          fi
+          PREV="$RUNNER_TEMP/previous-ledger"
+          mkdir -p "$PREV/data"
+          for f in config.json data/entries.json data/roots.json; do
+            if ! git show "$BEFORE:$f" > "$PREV/$f" 2>/dev/null; then
+              echo "The previous commit has no $f, so there is no earlier ledger to compare with."
+              exit 0
+            fi
+          done
+          OLD_ID=$(node -e 'try{const c=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));process.stdout.write(String(c.ledger&&c.ledger.format==="v2"?c.ledger.id:""))}catch(e){}' "$PREV/config.json")
+          NEW_ID=$(node -e 'const c=JSON.parse(require("fs").readFileSync("config.json","utf8"));process.stdout.write(String(c.ledger.id))')
+          if [ -z "$OLD_ID" ]; then
+            echo "The previous commit did not hold a format v2 ledger. Nothing to compare with."
+            exit 0
+          fi
+          if [ "$OLD_ID" != "$NEW_ID" ]; then
+            echo "::warning::The ledger id changed from '$OLD_ID' to '$NEW_ID'. This is treated as a new ledger; the append-only check does not apply."
+            exit 0
+          fi
+          node tools/verify.mjs --dir "$PREV" --checkpoint-only --write-checkpoint "$RUNNER_TEMP/previous-checkpoint.json"
+          node tools/verify.mjs --quiet --since "$RUNNER_TEMP/previous-checkpoint.json" $VERIFY_ARGS

@@ -1,0 +1,563 @@
+{
+  "schema_version": "2.0",
+  "ledger": {
+    "id": "public-ledger-demo-2022",
+    "format": "v2"
+  },
+  "site": {
+    "name": "Public Ledger",
+    "slug": "public-ledger",
+    "tagline": "Famine relief appeal, {sought}. Public record at month {month} of {months}.",
+    "notice": "Illustrative data. Demonstration only, not affiliated with WFP or the UN.",
+    "footer": [
+      "Illustrative data. Demonstration only, not affiliated with WFP or the UN. Plan baseline uses figures published on 3 November 2021; every receipt, contract, payment, delivery, verification, supplier, dispute and flag shown here is synthetic, produced by the demo generator in this repository.",
+      "A tamper-evident log proves a record was not changed after publication. It does not prove the record was true. That is what the verification stage and independent monitoring are for."
+    ],
+    "logo": null,
+    "data_note": "The plan baseline is the appeal as published; everything else on this site is synthetic.",
+    "synthetic_name_note": "invented name",
+    "default_country": "YEM"
+  },
+  "locale": "en-GB",
+  "number_locale": "en-US",
+  "currency": {
+    "code": "USD",
+    "exponent": 2,
+    "minor_unit": {
+      "name": "cents",
+      "symbol": "c"
+    }
+  },
+  "theme": {
+    "light": {
+      "accent": "#0a6457",
+      "focus": "#0a6457"
+    },
+    "dark": {
+      "accent": "#5fcab5",
+      "focus": "#5fcab5"
+    }
+  },
+  "appeal": {
+    "title": "Famine relief appeal",
+    "start": "2022-01-01",
+    "duration_months": 12,
+    "summary": "{sought} was sought to keep {people_long} people in {countries} countries from famine for one year."
+  },
+  "labels": {
+    "publisher": "the agency",
+    "people_in_need": "People in IPC phase 4 and 5 (target)",
+    "phase_scale": "IPC phase",
+    "target_population": "Phase 4 and 5 population",
+    "funnel": {
+      "sought": "Sought",
+      "pledged": "Pledged",
+      "received": "Received",
+      "allocated": "Allocated",
+      "committed": "Committed",
+      "disbursed": "Disbursed",
+      "delivered": "Delivered",
+      "verified": "Verified"
+    }
+  },
+  "vocabularies": {
+    "budget_lines": [
+      {
+        "key": "food",
+        "label": "Food and its delivery",
+        "kind": "transfer",
+        "reach_label": "Reached people as food",
+        "reach_note": "value of commodities handed over"
+      },
+      {
+        "key": "cash",
+        "label": "Cash and food vouchers",
+        "kind": "transfer",
+        "reach_label": "Reached people as cash or vouchers",
+        "reach_note": "value credited to households"
+      },
+      {
+        "key": "country",
+        "label": "Country-specific costs",
+        "kind": "overhead",
+        "split_label": "Country management",
+        "split_note": "country-specific costs paid",
+        "note": "The plan for this line is published per country, not per sub-category. Staff costs are published by grade band and headcount, never by name. US$2.4M of the line is a rounding difference in the published plan and is not assigned to any country."
+      },
+      {
+        "key": "global",
+        "label": "Global and regional operations",
+        "kind": "overhead",
+        "split_label": "Global administration",
+        "split_note": "global and regional operations paid",
+        "note": "Sub-category plan figures are illustrative; the published plan gives only the line total."
+      }
+    ],
+    "regions": [
+      {
+        "key": "SECA",
+        "label": "South East & Central Asia"
+      },
+      {
+        "key": "MENA",
+        "label": "Middle East & Northern Africa"
+      },
+      {
+        "key": "WCA",
+        "label": "West & Central Africa"
+      },
+      {
+        "key": "SA",
+        "label": "Southern Africa"
+      },
+      {
+        "key": "EA",
+        "label": "Eastern Africa"
+      },
+      {
+        "key": "LAC",
+        "label": "Latin America & Caribbean"
+      },
+      {
+        "key": "GLB",
+        "label": "Global / not country-specific"
+      }
+    ],
+    "modalities": [
+      {
+        "key": "food",
+        "label": "In-kind food"
+      },
+      {
+        "key": "cash",
+        "label": "Cash"
+      },
+      {
+        "key": "voucher",
+        "label": "Vouchers"
+      },
+      {
+        "key": "ops",
+        "label": "Operations"
+      }
+    ],
+    "stages": [
+      {
+        "key": "pledge",
+        "label": "Pledge"
+      },
+      {
+        "key": "receipt",
+        "label": "Receipt"
+      },
+      {
+        "key": "allocation",
+        "label": "Allocation"
+      },
+      {
+        "key": "commitment",
+        "label": "Commitment"
+      },
+      {
+        "key": "disbursement",
+        "label": "Disbursement"
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery"
+      },
+      {
+        "key": "loss",
+        "label": "Loss or write-off"
+      },
+      {
+        "key": "verification",
+        "label": "Verification"
+      }
+    ],
+    "events": [
+      {
+        "key": "evidence_added",
+        "label": "Evidence added"
+      },
+      {
+        "key": "dispute_opened",
+        "label": "Dispute opened"
+      },
+      {
+        "key": "dispute_closed",
+        "label": "Dispute closed"
+      },
+      {
+        "key": "redaction_lifted",
+        "label": "Redaction lifted"
+      },
+      {
+        "key": "content_withdrawn",
+        "label": "Content withdrawn"
+      }
+    ],
+    "statuses": [
+      {
+        "key": "pledged",
+        "label": "Pledged",
+        "group": "upstream",
+        "glyph": "ring",
+        "tone": "ink3",
+        "description": "Promised by a donor. No cash yet."
+      },
+      {
+        "key": "received",
+        "label": "Received",
+        "group": "upstream",
+        "glyph": "ring-dot",
+        "tone": "slate",
+        "description": "Cash received by the agency."
+      },
+      {
+        "key": "allocated",
+        "label": "Allocated",
+        "group": "upstream",
+        "glyph": "square",
+        "tone": "slate",
+        "amount_status": "planned",
+        "description": "Assigned to a country, budget line and modality."
+      },
+      {
+        "key": "committed",
+        "label": "Committed",
+        "group": "upstream",
+        "glyph": "square-dot",
+        "tone": "slate",
+        "amount_status": "planned",
+        "description": "Under contract or purchase order."
+      },
+      {
+        "key": "planned",
+        "label": "Planned",
+        "group": "delivery",
+        "glyph": "dashed-ring",
+        "tone": "ink3",
+        "fill": "outline",
+        "description": "Allocated but not yet paid out."
+      },
+      {
+        "key": "transit",
+        "label": "In transit",
+        "group": "delivery",
+        "glyph": "half",
+        "tone": "slate",
+        "fill": "hatch",
+        "description": "Paid, not yet delivered."
+      },
+      {
+        "key": "claimed",
+        "label": "Delivered (claimed)",
+        "group": "delivery",
+        "glyph": "disc",
+        "tone": "slate",
+        "fill": "solid",
+        "description": "Delivery reported by the agency, not yet covered in full by independent verification."
+      },
+      {
+        "key": "verified",
+        "label": "Verified",
+        "group": "delivery",
+        "glyph": "check",
+        "tone": "accent",
+        "fill": "solid",
+        "description": "Covered in full by verification entries from an independent party."
+      },
+      {
+        "key": "disputed",
+        "label": "Disputed",
+        "group": "delivery",
+        "glyph": "warning",
+        "tone": "amber",
+        "fill": "cross",
+        "description": "A dispute on the entry is open."
+      },
+      {
+        "key": "writtenoff",
+        "label": "Lost or written off",
+        "group": "delivery",
+        "glyph": "cross-box",
+        "tone": "red",
+        "fill": "dots",
+        "description": "Paid and will never reach a person."
+      }
+    ],
+    "context_tags": [
+      {
+        "key": "conflict",
+        "label": "active conflict"
+      },
+      {
+        "key": "landlocked",
+        "label": "landlocked"
+      },
+      {
+        "key": "access",
+        "label": "access constraints"
+      },
+      {
+        "key": "island",
+        "label": "island supply chain"
+      },
+      {
+        "key": "drought",
+        "label": "drought"
+      },
+      {
+        "key": "economic",
+        "label": "economic crisis"
+      },
+      {
+        "key": "flood",
+        "label": "seasonal flooding"
+      },
+      {
+        "key": "insecurity",
+        "label": "urban insecurity"
+      },
+      {
+        "key": "import",
+        "label": "import dependent"
+      }
+    ]
+  },
+  "redaction_rules": [
+    {
+      "code": "REC-00",
+      "field": "recipients",
+      "data": "Recipients",
+      "committed": false,
+      "reason": "Recipient data is never individual. Aggregated to district with a minimum cell size.",
+      "review": "Standing rule"
+    },
+    {
+      "code": "LOC-00",
+      "field": "distribution_point_coordinates",
+      "data": "Locations",
+      "committed": false,
+      "reason": "Warehouse and distribution point coordinates are never published.",
+      "review": "Standing rule"
+    },
+    {
+      "code": "LOC-01",
+      "field": "admin1_region",
+      "data": "Locations",
+      "committed": true,
+      "reason": "Location coarsened to country level in a conflict area.",
+      "review": "Review date on each entry"
+    },
+    {
+      "code": "TIM-01",
+      "field": "occurred_on",
+      "data": "Timing",
+      "committed": true,
+      "reason": "A distribution in an insecure area is published with the month only, and not before the month is over. The exact date is committed to and revealed 30 days after the distribution.",
+      "review": "Lifted 30 days after the event"
+    },
+    {
+      "code": "SEC-02",
+      "field": "counterparty_name",
+      "data": "Suppliers",
+      "committed": true,
+      "reason": "Naming this counterparty would create a security risk for its staff. Category and amount stay public.",
+      "review": "Review date on each entry"
+    },
+    {
+      "code": "THR-01",
+      "field": "counterparty_name",
+      "data": "Suppliers",
+      "committed": true,
+      "reason": "Below the supplier naming threshold (US$1M per contract).",
+      "review": "Standing rule"
+    },
+    {
+      "code": "STF-01",
+      "field": "staff_names",
+      "data": "Staff",
+      "committed": false,
+      "reason": "Staff costs are published by grade band and headcount, never by name.",
+      "review": "Standing rule"
+    },
+    {
+      "code": "INV-01",
+      "field": "loss_reason",
+      "data": "Investigations",
+      "committed": true,
+      "reason": "Under investigation. Amount is shown; the reason is committed to and released on closure.",
+      "review": "Review date on each entry"
+    },
+    {
+      "code": "COM-01",
+      "field": "evidence",
+      "data": "Evidence",
+      "committed": false,
+      "reason": "Commercial terms withheld from documents; a summary and the document hash are published.",
+      "review": "Standing rule"
+    }
+  ],
+  "redaction_review_note": "Every redaction carries a reason code and a review date. Where a single value is withheld, the entry carries a commitment to it, so the value revealed later can be checked against what was held back at the time. An independent panel reviews a sample each quarter; its findings are on the attestation register.",
+  "overhead": {
+    "intro": "It covers offices, staff, security, monitoring, supply lines, administration and audit.",
+    "commentary": "Overhead is running ahead of delivery as a share of money paid, because offices and staff are paid monthly while food takes weeks to arrive. That gap is shown, not smoothed.",
+    "indirect_rate": "0.065",
+    "classification_rules": [
+      "A cost sits in \"Food and its delivery\" only if it buys commodities or moves, stores or hands them over. Shipping, warehousing and escorts are in that line and are reported separately from the value that reaches people.",
+      "Transfer fees charged by financial providers sit in \"Cash and food vouchers\" and are counted as delivery cost, never as money reaching people.",
+      "Country office staff are country-specific costs even when they run distributions. No staff cost is reclassified as programme delivery.",
+      "Monitoring of distributions is a country-specific cost. External audit and evaluation are global costs.",
+      "The standard indirect support cost rate is 6.5% of contributions. It is shown against the global line, not netted off receipts.",
+      "The cost of running Public Ledger, including independent witness fees, is global overhead and has its own row.",
+      "Any change to these rules changes the signed manifest from that day on, and is a dated changelog entry. Earlier figures are never restated silently."
+    ]
+  },
+  "flags": {
+    "response_target_working_days": 10,
+    "categories": [
+      {
+        "key": "amount",
+        "label": "Amount looks wrong"
+      },
+      {
+        "key": "delivery",
+        "label": "Delivery not confirmed locally"
+      },
+      {
+        "key": "counterparty",
+        "label": "Counterparty concern"
+      },
+      {
+        "key": "redaction",
+        "label": "Redaction challenged"
+      },
+      {
+        "key": "duplicate",
+        "label": "Possible duplicate"
+      },
+      {
+        "key": "other",
+        "label": "Other"
+      }
+    ],
+    "statuses": [
+      {
+        "key": "open",
+        "label": "Open",
+        "state": "open"
+      },
+      {
+        "key": "responded",
+        "label": "Responded",
+        "state": "responded"
+      },
+      {
+        "key": "closed_upheld",
+        "label": "Closed: upheld",
+        "state": "closed",
+        "upheld": true
+      },
+      {
+        "key": "closed_not_upheld",
+        "label": "Closed: not upheld",
+        "state": "closed"
+      }
+    ],
+    "submit": {
+      "mode": "local",
+      "repository": null,
+      "labels": [
+        "public-flag"
+      ],
+      "url": null
+    }
+  },
+  "integrity": {
+    "signature_algorithm": "Ed25519",
+    "witness_policy": {
+      "required": 1,
+      "within_days": 3
+    },
+    "mirrors_expected": 3,
+    "key_publication": [],
+    "note": "DEMO KEYS. Every signing key in this demo is derived from a seed printed in tools/lib/demo-keys.mjs, so the private halves are public and anyone can sign with them. They prove nothing. A real ledger uses keys held by the publisher and by independent witnesses. Who the witnesses are (an audit institution, a university consortium, donor appointees) is an open decision."
+  },
+  "keys": [
+    {
+      "id": "agency-2022a",
+      "role": "agency",
+      "name": "DEMO agency key A (private half is public)",
+      "public_key": "qTuPWVgTmOKp0MLt+RrkF4l/3VHB0WtbnsDxTlaGcR8=",
+      "valid_from": "2021-12-01",
+      "valid_to": "2022-03-16",
+      "revoked_at": null
+    },
+    {
+      "id": "agency-2022b",
+      "role": "agency",
+      "name": "DEMO agency key B (private half is public)",
+      "public_key": "UsQVZ0mmrSmFoHe9xejKLZ5IcQmw0Vj0hPYXiy8qJ3Q=",
+      "valid_from": "2022-03-17",
+      "valid_to": null,
+      "revoked_at": null
+    },
+    {
+      "id": "witness-a",
+      "role": "witness",
+      "name": "DEMO witness A (private half is public)",
+      "public_key": "xdW4n+8C5TvgT088H05TaMnrrlYo8zurMoEoeh0iG70=",
+      "valid_from": "2021-12-01",
+      "valid_to": null,
+      "revoked_at": null
+    },
+    {
+      "id": "witness-b",
+      "role": "witness",
+      "name": "DEMO witness B (private half is public)",
+      "public_key": "QhoooC5sl2C5Fmxdgd1aRxknzEGNncbY835kpGxxBCU=",
+      "valid_from": "2021-12-01",
+      "valid_to": null,
+      "revoked_at": null
+    }
+  ],
+  "links": {
+    "repository": null,
+    "code_licence": {
+      "name": "Apache-2.0",
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    "data_licence": {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "contact": null
+  },
+  "api": {
+    "base_url": null
+  },
+  "open_data": {
+    "repository_contents": "Format specification, schemas, transformation code, classification rules, redaction rules, verifier and tests",
+    "update_frequency": "Daily. Not real time.",
+    "changelog": [
+      {
+        "date": "2022-05-05",
+        "text": "Redaction review: 3 supplier names released after panel finding ATT-004. Each release is an entry in the log and is checked against the commitment made when the name was withheld."
+      },
+      {
+        "date": "2022-04-01",
+        "text": "Plan revision 2: reallocation within the food line. The earlier plan file stays published."
+      },
+      {
+        "date": "2022-03-17",
+        "text": "Agency signing key rotated. Roots dated before this day are signed with key A, later roots with key B."
+      },
+      {
+        "date": "2022-01-01",
+        "text": "Ledger format v2, classification rules and redaction rules published."
+      }
+    ]
+  }
+}

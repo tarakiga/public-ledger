@@ -1,0 +1,2974 @@
+{
+  "as_of": "2022-05-31",
+  "phase_note": "Baseline phase 4 and 5 figures are from the published plan where given. Phase 3 and all latest figures are illustrative.",
+  "pipeline_note": "Tonnage is an illustrative conversion (60% of food line value is commodity, at $560 per tonne). The split between sea, port and warehouse is illustrative.",
+  "countries": [
+    {
+      "country": "COD",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 12002000,
+          "latest": 12405000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 6729000,
+          "latest": 7292000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 96,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 10061,
+          "value": 939000000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 7737,
+          "value": 722106000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 3684,
+          "value": 343860000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 7000,
+          "value": 653334000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4418,
+          "value": 412300000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "AFG",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 13864000,
+          "latest": 14781000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 5500000,
+          "latest": 5578000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 64,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 29549,
+          "value": 2757900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 10798,
+          "value": 1007790000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 7199,
+          "value": 671860000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 17996,
+          "value": 1679650000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 85354,
+          "value": 7966400000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "YEM",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 13896000,
+          "latest": 15517000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 5058000,
+          "latest": 5063000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 47000,
+          "latest": 31000,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 67,
+      "pipeline_breaks": 4,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 91227,
+          "value": 8514500000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 23090,
+          "value": 2155020000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 10995,
+          "value": 1026200000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 20891,
+          "value": 1949780000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 113087,
+          "value": 10554800000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "ETH",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 12028000,
+          "latest": 12351000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 4332000,
+          "latest": 4491000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 401000,
+          "latest": 312000,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 58,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 26690,
+          "value": 2491100000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 4844,
+          "value": 452100000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 3229,
+          "value": 301400000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 8073,
+          "value": 753500000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 85565,
+          "value": 7986100000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SDN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 4995000,
+          "latest": 4977000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 2697000,
+          "latest": 2412000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 85,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 16023,
+          "value": 1495500000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 10787,
+          "value": 1006782000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 5137,
+          "value": 479420000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 9760,
+          "value": 910898000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 59444,
+          "value": 5548100000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SSD",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 6528000,
+          "latest": 6340000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 2413000,
+          "latest": 2268000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 108000,
+          "latest": 144000,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 76,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 59067,
+          "value": 5512900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 24127,
+          "value": 2251890000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 16085,
+          "value": 1501260000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 40212,
+          "value": 3753150000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 57490,
+          "value": 5365700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "VEN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 6659000,
+          "latest": 7256000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 2300000,
+          "latest": 2152000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 87,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 4269,
+          "value": 398400000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 958,
+          "value": 89418000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 456,
+          "value": 42580000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 867,
+          "value": 80902000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 14424,
+          "value": 1346200000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 384,
+          "value": 35800000,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "HTI",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 3126000,
+          "latest": 3136000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 1338000,
+          "latest": 1107000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 95,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 1668,
+          "value": 155700000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 186,
+          "value": 17346000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 89,
+          "value": 8260000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 168,
+          "value": 15694000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4064,
+          "value": 379300000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SYR",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 2732000,
+          "latest": 2716000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 1273000,
+          "latest": 1262000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 78,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 26464,
+          "value": 2470000000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 28370,
+          "value": 2647848000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 13509,
+          "value": 1260880000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 25668,
+          "value": 2395672000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 34686,
+          "value": 3237400000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 1184,
+          "value": 110500000,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "PAK",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 1475000,
+          "latest": 1442000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 991000,
+          "latest": 1016000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 66,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 4335,
+          "value": 404600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 428,
+          "value": 39942000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 204,
+          "value": 19020000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 387,
+          "value": 36138000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4421,
+          "value": 412600000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "HND",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 773000,
+          "latest": 821000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 534000,
+          "latest": 451000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 77,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 7504,
+          "value": 700400000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 206,
+          "value": 19236000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 98,
+          "value": 9160000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 186,
+          "value": 17404000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 8809,
+          "value": 822200000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "GTM",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 1154000,
+          "latest": 1214000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 533000,
+          "latest": 482000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 76,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 4464,
+          "value": 416600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 164,
+          "value": 15330000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 78,
+          "value": 7300000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 149,
+          "value": 13870000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4318,
+          "value": 403000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SLV",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 391000,
+          "latest": 380000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 213000,
+          "latest": 176000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 67,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 1652,
+          "value": 154200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 302,
+          "value": 28182000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 144,
+          "value": 13420000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 273,
+          "value": 25498000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1092,
+          "value": 101900000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "NIC",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 347000,
+          "latest": 331000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 213000,
+          "latest": 204000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 61,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 2531,
+          "value": 236200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 288,
+          "value": 26838000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 137,
+          "value": 12780000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 260,
+          "value": 24282000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 2475,
+          "value": 231000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SOM",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 1396000,
+          "latest": 1390000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 882000,
+          "latest": 762000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 55,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 2957,
+          "value": 276000000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 1301,
+          "value": 121464000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 620,
+          "value": 57840000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1177,
+          "value": 109896000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 22836,
+          "value": 2131400000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "KEN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 982000,
+          "latest": 1045000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 490000,
+          "latest": 455000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 69,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 939,
+          "value": 87600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 223,
+          "value": 20832000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 106,
+          "value": 9920000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 202,
+          "value": 18848000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 9070,
+          "value": 846500000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "UGA",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 489000,
+          "latest": 476000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 196000,
+          "latest": 178000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 76,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 579,
+          "value": 54000000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 698,
+          "value": 65100000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 465,
+          "value": 43400000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1162,
+          "value": 108500000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 3347,
+          "value": 312400000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "BDI",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 364000,
+          "latest": 406000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 147000,
+          "latest": 127000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 89,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 2096,
+          "value": 195600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 257,
+          "value": 23970000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 171,
+          "value": 15980000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 428,
+          "value": 39950000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4895,
+          "value": 456900000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 222,
+          "value": 20700000,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "DJI",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 85000,
+          "latest": 82000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 49000,
+          "latest": 44000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 55,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 242,
+          "value": 22600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 423,
+          "value": 39522000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 202,
+          "value": 18820000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 383,
+          "value": 35758000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1240,
+          "value": 115700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "MDG",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 699000,
+          "latest": 700000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 460000,
+          "latest": 455000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 28000,
+          "latest": 18000,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 72,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 14724,
+          "value": 1374200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 2843,
+          "value": 265356000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 1354,
+          "value": 126360000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 2572,
+          "value": 240084000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 23435,
+          "value": 2187300000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "MOZ",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 784000,
+          "latest": 783000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 488000,
+          "latest": 393000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 53,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 3071,
+          "value": 286600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 2324,
+          "value": 216888000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 1107,
+          "value": 103280000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 2102,
+          "value": 196232000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 14456,
+          "value": 1349200000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "ZWE",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 962000,
+          "latest": 990000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 571000,
+          "latest": 609000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 92,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 4595,
+          "value": 428900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 1268,
+          "value": 118380000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 846,
+          "value": 78920000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 2114,
+          "value": 197300000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 5719,
+          "value": 533800000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 118,
+          "value": 11000000,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "MWI",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 638000,
+          "latest": 680000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 244000,
+          "latest": 245000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 94,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 1737,
+          "value": 162100000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 244,
+          "value": 22800000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 163,
+          "value": 15200000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 407,
+          "value": 38000000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 2621,
+          "value": 244600000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "ZMB",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 607000,
+          "latest": 598000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 244000,
+          "latest": 223000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 56,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 1566,
+          "value": 146200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 35,
+          "value": 3270000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 23,
+          "value": 2180000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 58,
+          "value": 5450000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 3735,
+          "value": 348600000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "AGO",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 486000,
+          "latest": 462000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 325000,
+          "latest": 345000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 78,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 5569,
+          "value": 519800000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 1002,
+          "value": 93492000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 477,
+          "value": 44520000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 906,
+          "value": 84588000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 4186,
+          "value": 390700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "TZA",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 457000,
+          "latest": 486000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 163000,
+          "latest": 151000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 91,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 867,
+          "value": 80900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 371,
+          "value": 34608000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 177,
+          "value": 16480000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 335,
+          "value": 31312000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 2734,
+          "value": 255200000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "LSO",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 135000,
+          "latest": 131000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 81000,
+          "latest": 71000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 92,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 481,
+          "value": 44900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 95,
+          "value": 8880000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 63,
+          "value": 5920000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 159,
+          "value": 14800000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 536,
+          "value": 50000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SWZ",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 161000,
+          "latest": 157000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 65000,
+          "latest": 63000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 87,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 560,
+          "value": 52300000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 69,
+          "value": 6420000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 46,
+          "value": 4280000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 115,
+          "value": 10700000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 437,
+          "value": 40800000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "NAM",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 135000,
+          "latest": 133000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 65000,
+          "latest": 66000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 88,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 695,
+          "value": 64900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 101,
+          "value": 9408000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 48,
+          "value": 4480000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 91,
+          "value": 8512000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1465,
+          "value": 136700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "NGA",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 1513000,
+          "latest": 1524000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 684000,
+          "latest": 574000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 67,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 3524,
+          "value": 328900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 1696,
+          "value": 158256000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 807,
+          "value": 75360000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1534,
+          "value": 143184000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 6064,
+          "value": 566000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "BFA",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 539000,
+          "latest": 527000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 380000,
+          "latest": 319000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 67,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 7613,
+          "value": 710500000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 494,
+          "value": 46080000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 329,
+          "value": 30720000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 823,
+          "value": 76800000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 11620,
+          "value": 1084500000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "NER",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 624000,
+          "latest": 617000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 304000,
+          "latest": 269000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 79,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 833,
+          "value": 77700000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 424,
+          "value": 39600000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 283,
+          "value": 26400000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 707,
+          "value": 66000000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 6289,
+          "value": 587000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "MLI",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 545000,
+          "latest": 537000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 266000,
+          "latest": 288000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 83,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 2370,
+          "value": 221200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 825,
+          "value": 76980000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 550,
+          "value": 51320000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1375,
+          "value": 128300000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 9019,
+          "value": 841800000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "TCD",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 593000,
+          "latest": 569000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 228000,
+          "latest": 228000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 64,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 3044,
+          "value": 284100000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 894,
+          "value": 83460000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 596,
+          "value": 55640000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1490,
+          "value": 139100000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 6579,
+          "value": 614000000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "CMR",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 481000,
+          "latest": 534000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 228000,
+          "latest": 211000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 87,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 3034,
+          "value": 283200000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 285,
+          "value": 26586000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 136,
+          "value": 12660000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 258,
+          "value": 24054000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 3605,
+          "value": 336500000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "CAF",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 562000,
+          "latest": 593000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 266000,
+          "latest": 286000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 86,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 2560,
+          "value": 238900000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 949,
+          "value": 88560000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 633,
+          "value": 59040000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 1581,
+          "value": 147600000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 21443,
+          "value": 2001300000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SLE",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 169000,
+          "latest": 168000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 114000,
+          "latest": 107000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 95,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 1608,
+          "value": 150100000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 203,
+          "value": 18900000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 96,
+          "value": 9000000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 183,
+          "value": 17100000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1133,
+          "value": 105700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "LBR",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 216000,
+          "latest": 208000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 76000,
+          "latest": 69000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 57,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 100,
+          "value": 9300000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 93,
+          "value": 8652000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 44,
+          "value": 4120000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 84,
+          "value": 7828000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1359,
+          "value": 126800000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "MRT",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 207000,
+          "latest": 221000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 76000,
+          "latest": 78000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 64,
+      "pipeline_breaks": 3,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 912,
+          "value": 85100000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 54,
+          "value": 5040000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 26,
+          "value": 2400000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 49,
+          "value": 4560000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 851,
+          "value": 79400000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "GIN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 198000,
+          "latest": 211000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 76000,
+          "latest": 80000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 65,
+      "pipeline_breaks": 1,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 242,
+          "value": 22600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 309,
+          "value": 28854000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 147,
+          "value": 13740000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 280,
+          "value": 26106000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 1403,
+          "value": 130900000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "SEN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 173000,
+          "latest": 181000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 76000,
+          "latest": 63000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 69,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 531,
+          "value": 49600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 170,
+          "value": 15876000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 81,
+          "value": 7560000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 154,
+          "value": 14364000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 510,
+          "value": 47600000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 0,
+          "value": 0,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "TGO",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 96000,
+          "latest": 105000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 38000,
+          "latest": 38000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 64,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 350,
+          "value": 32700000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 23,
+          "value": 2184000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 11,
+          "value": 1040000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 21,
+          "value": 1976000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 295,
+          "value": 27500000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 5,
+          "value": 500000,
+          "status": "writtenoff"
+        }
+      ]
+    },
+    {
+      "country": "BEN",
+      "phases": [
+        {
+          "label": "Phase 3, crisis",
+          "baseline": 73000,
+          "latest": 81000,
+          "in_target": false
+        },
+        {
+          "label": "Phase 4, emergency",
+          "baseline": 38000,
+          "latest": 32000,
+          "in_target": true
+        },
+        {
+          "label": "Phase 5, catastrophe",
+          "baseline": 0,
+          "latest": 0,
+          "in_target": true
+        }
+      ],
+      "adequacy_pct": 93,
+      "pipeline_breaks": 2,
+      "pipeline": [
+        {
+          "label": "In procurement",
+          "note": "under contract, not yet paid",
+          "tonnes": 306,
+          "value": 28600000,
+          "status": "planned"
+        },
+        {
+          "label": "At sea or in transit to the country",
+          "note": null,
+          "tonnes": 4,
+          "value": 378000,
+          "status": "transit"
+        },
+        {
+          "label": "In port or at the border",
+          "note": null,
+          "tonnes": 2,
+          "value": 180000,
+          "status": "transit"
+        },
+        {
+          "label": "In warehouse",
+          "note": null,
+          "tonnes": 4,
+          "value": 342000,
+          "status": "transit"
+        },
+        {
+          "label": "Distributed",
+          "note": "handed over, claimed",
+          "tonnes": 372,
+          "value": 34700000,
+          "status": "claimed"
+        },
+        {
+          "label": "Lost",
+          "note": "spoilage, looting, diversion, damage",
+          "tonnes": 18,
+          "value": 1700000,
+          "status": "writtenoff"
+        }
+      ]
+    }
+  ]
+}

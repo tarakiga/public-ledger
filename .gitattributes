@@ -1,0 +1,2 @@
+# Signed roots commit to the exact bytes of the data files. Never convert line endings.
+*.json -text

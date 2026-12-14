@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Outcomes by country",
+  "type": "object",
+  "required": [
+    "countries"
+  ],
+  "properties": {
+    "as_of": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Date the figures were computed for.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "phase_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source note for the phase table."
+    },
+    "pipeline_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source note for the pipeline table."
+    },
+    "countries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "country"
+        ],
+        "properties": {
+          "country": {
+            "type": "string",
+            "description": "Country code."
+          },
+          "phases": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "baseline": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "latest": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ]
+                },
+                "in_target": {
+                  "type": "boolean",
+                  "description": "Counts towards the target population."
+                }
+              }
+            }
+          },
+          "adequacy_pct": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Share of the planned ration or transfer actually delivered."
+          },
+          "pipeline_breaks": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "pipeline": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "label"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string"
+                },
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "tonnes": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                },
+                "value": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "description": "Minor units of the base currency."
+                },
+                "status": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "description": "Delivery status key used for the swatch."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,477 @@
+{
+  "format": "v2",
+  "about": "Test vectors for ledger format v2. See SPEC.md. Produced by tools/make-test-vectors.mjs; checked by tools/test.mjs.",
+  "hash": {
+    "algorithm": "SHA-256, lowercase hex, over the UTF-8 bytes of a string",
+    "cases": [
+      {
+        "input": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "input": "abc",
+        "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad"
+      },
+      {
+        "input": "café",
+        "sha256": "850f7dc43910ff890f8879c0ed26fe697c93a067ad93a7d50f466a7028a9bf4e"
+      }
+    ]
+  },
+  "canonical_json": {
+    "cases": [
+      {
+        "name": "keys sorted by UTF-16 code unit, no whitespace",
+        "value": {
+          "b": 1,
+          "a": [
+            true,
+            false,
+            null
+          ],
+          "A": "x",
+          "aa": {}
+        },
+        "canonical": "{\"A\":\"x\",\"a\":[true,false,null],\"aa\":{},\"b\":1}",
+        "sha256": "bb7d95d15a55ac081843b3cebf2d964c0143cf7f88d143fcf83b8a879d33820a"
+      },
+      {
+        "name": "integers only; negative and zero",
+        "value": {
+          "n": [
+            0,
+            -1,
+            9007199254740991,
+            -9007199254740991
+          ]
+        },
+        "canonical": "{\"n\":[0,-1,9007199254740991,-9007199254740991]}",
+        "sha256": "9865c628036ff2e59e127da0efe0c5f7bb4655b981608640ec0528f4662ddd4e"
+      },
+      {
+        "name": "strings escaped as JSON.stringify does; non-ASCII kept as is",
+        "value": {
+          "s": "line\nbreak \"quoted\" \\ tab\t café 中文 🌾"
+        },
+        "canonical": "{\"s\":\"line\\nbreak \\\"quoted\\\" \\\\ tab\\t café 中文 🌾\"}",
+        "sha256": "3446abee9b60adc117d827df98fca00c51603f7f0b81901f1bebfd0cde244c5d"
+      },
+      {
+        "name": "a decimal is carried as a string",
+        "value": {
+          "fx_rate": "0.9137",
+          "amount": 123456
+        },
+        "canonical": "{\"amount\":123456,\"fx_rate\":\"0.9137\"}",
+        "sha256": "e801ffc00764103f589010f074ff25223bc9aa441022e9611350356701583600"
+      },
+      {
+        "name": "empty containers",
+        "value": {
+          "a": [],
+          "o": {},
+          "s": ""
+        },
+        "canonical": "{\"a\":[],\"o\":{},\"s\":\"\"}",
+        "sha256": "c127f9b3c6f4233b3976f8e2d54486ab15f9a46cfa50fc14ae6d0787d1ac2917"
+      }
+    ],
+    "must_reject": [
+      {
+        "name": "a number with a fraction",
+        "json": "{\"amount\":1.5}"
+      },
+      {
+        "name": "an exponent that is not an integer",
+        "json": "{\"amount\":1e-3}"
+      },
+      {
+        "name": "an integer outside the safe range",
+        "json": "{\"amount\":9007199254740993}"
+      },
+      {
+        "name": "a string that is not NFC (e followed by a combining acute accent)",
+        "json": "{\"name\":\"cafe\\u0301\"}"
+      },
+      {
+        "name": "an object key that is not NFC",
+        "json": "{\"cafe\\u0301\":1}"
+      },
+      {
+        "name": "an unpaired surrogate",
+        "json": "{\"name\":\"\\ud83c\"}"
+      }
+    ]
+  },
+  "entries": {
+    "genesis_prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "rule": "content_hash = SHA-256(canonical(content)); hash = SHA-256(prev_hash + content_hash), the two hex strings joined with nothing between",
+    "chain": [
+      {
+        "content": {
+          "kind": "transaction",
+          "id": "T-0001",
+          "stage": "pledge",
+          "occurred_on": "2030-01-05",
+          "recorded_at": "2030-01-06",
+          "parents": [],
+          "amount": 250000000,
+          "original_currency": "EUR",
+          "original_amount": 228425000,
+          "fx_rate": "0.9137",
+          "donor": "Example Donor",
+          "counterparty_category": "Donor government",
+          "evidence": [],
+          "redactions": []
+        },
+        "canonical": "{\"amount\":250000000,\"counterparty_category\":\"Donor government\",\"donor\":\"Example Donor\",\"evidence\":[],\"fx_rate\":\"0.9137\",\"id\":\"T-0001\",\"kind\":\"transaction\",\"occurred_on\":\"2030-01-05\",\"original_amount\":228425000,\"original_currency\":\"EUR\",\"parents\":[],\"recorded_at\":\"2030-01-06\",\"redactions\":[],\"stage\":\"pledge\"}",
+        "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "content_hash": "2bd2c67645fb305f980d4800d3faf4d230c47f6da6b514b9a96e17d120afd153",
+        "hash": "7282e3a29676b1a78f0a2f20fb68089ebe1d2a0639a7465f8285eec85f74d75a"
+      },
+      {
+        "content": {
+          "kind": "transaction",
+          "id": "T-0002",
+          "stage": "receipt",
+          "occurred_on": "2030-01-20",
+          "recorded_at": "2030-01-20",
+          "parents": [
+            {
+              "id": "T-0001",
+              "amount": 100000000
+            }
+          ],
+          "amount": 100000000,
+          "donor": "Example Donor",
+          "tranche": "1",
+          "counterparty_category": "Donor government",
+          "counterparty_name": null,
+          "evidence": [
+            {
+              "id": "EV-1",
+              "type": "Bank advice",
+              "issued_by": "Bank",
+              "date": "2030-01-20",
+              "document_hash": "2e09ea878b77e2e7c75abcb3bba79fedc3ecbfa23f8cb1690fdf33de71236dd5"
+            }
+          ],
+          "redactions": [
+            {
+              "field": "counterparty_name",
+              "code": "SEC-02",
+              "review_date": "2030-07-01",
+              "commitment": "8cbebe3fb9b3820f242325d84bd9724f17e6855800b22657e1674263a826cb0d"
+            }
+          ]
+        },
+        "canonical": "{\"amount\":100000000,\"counterparty_category\":\"Donor government\",\"counterparty_name\":null,\"donor\":\"Example Donor\",\"evidence\":[{\"date\":\"2030-01-20\",\"document_hash\":\"2e09ea878b77e2e7c75abcb3bba79fedc3ecbfa23f8cb1690fdf33de71236dd5\",\"id\":\"EV-1\",\"issued_by\":\"Bank\",\"type\":\"Bank advice\"}],\"id\":\"T-0002\",\"kind\":\"transaction\",\"occurred_on\":\"2030-01-20\",\"parents\":[{\"amount\":100000000,\"id\":\"T-0001\"}],\"recorded_at\":\"2030-01-20\",\"redactions\":[{\"code\":\"SEC-02\",\"commitment\":\"8cbebe3fb9b3820f242325d84bd9724f17e6855800b22657e1674263a826cb0d\",\"field\":\"counterparty_name\",\"review_date\":\"2030-07-01\"}],\"stage\":\"receipt\",\"tranche\":\"1\"}",
+        "prev_hash": "7282e3a29676b1a78f0a2f20fb68089ebe1d2a0639a7465f8285eec85f74d75a",
+        "content_hash": "2ea35364dac8dcb3546313f038d80fa86618c3e2d85d5b3dd3d70a2e93f147ed",
+        "hash": "359a6b01749c7a1a3d1b729783046594e72e3a35de3e7447caeea2b9ad7dfd31"
+      },
+      {
+        "content": {
+          "kind": "event",
+          "id": "T-0003",
+          "event": "redaction_lifted",
+          "subject": "T-0002",
+          "occurred_on": "2030-07-01",
+          "recorded_at": "2030-07-01",
+          "field": "counterparty_name",
+          "value": "Example Haulage Ltd",
+          "salt": "c4a75f9e39af8e17f8f107d0fac8742638d1ec7a32f6607813ee4933f952a130"
+        },
+        "canonical": "{\"event\":\"redaction_lifted\",\"field\":\"counterparty_name\",\"id\":\"T-0003\",\"kind\":\"event\",\"occurred_on\":\"2030-07-01\",\"recorded_at\":\"2030-07-01\",\"salt\":\"c4a75f9e39af8e17f8f107d0fac8742638d1ec7a32f6607813ee4933f952a130\",\"subject\":\"T-0002\",\"value\":\"Example Haulage Ltd\"}",
+        "prev_hash": "359a6b01749c7a1a3d1b729783046594e72e3a35de3e7447caeea2b9ad7dfd31",
+        "content_hash": "0e0d4ba92c63fc0006f9502e5c365ece5c223c34fb8c8fc08edadbd6e4295eaf",
+        "hash": "267b4b4665ec4c7272c1add03a5ffbf59ee177c6f59efe44f175efce093d4cb8"
+      },
+      {
+        "content": {
+          "kind": "event",
+          "id": "T-0004",
+          "event": "content_withdrawn",
+          "subject": "T-0001",
+          "occurred_on": "2030-07-02",
+          "recorded_at": "2030-07-02",
+          "reason": "Published a private address in the note field by mistake.",
+          "replaced_by": null
+        },
+        "canonical": "{\"event\":\"content_withdrawn\",\"id\":\"T-0004\",\"kind\":\"event\",\"occurred_on\":\"2030-07-02\",\"reason\":\"Published a private address in the note field by mistake.\",\"recorded_at\":\"2030-07-02\",\"replaced_by\":null,\"subject\":\"T-0001\"}",
+        "prev_hash": "267b4b4665ec4c7272c1add03a5ffbf59ee177c6f59efe44f175efce093d4cb8",
+        "content_hash": "37fa85ebeeab5ec203bef497ebfaf6e8234869646d81e372b88b939ed8226fd3",
+        "hash": "9957501a8ac09caf52054743d18fc0afadde81acf7476a793784b400fe0dc3d6"
+      }
+    ],
+    "withdrawn_form_of_first_entry": {
+      "id": "T-0001",
+      "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "content_hash": "2bd2c67645fb305f980d4800d3faf4d230c47f6da6b514b9a96e17d120afd153",
+      "hash": "7282e3a29676b1a78f0a2f20fb68089ebe1d2a0639a7465f8285eec85f74d75a",
+      "withdrawn": {
+        "by": "T-0004",
+        "on": "2030-07-02"
+      }
+    }
+  },
+  "commitment": {
+    "rule": "SHA-256(salt + \"|\" + field + \"|\" + canonical(value)), salt as 64 lowercase hex characters",
+    "salt": "c4a75f9e39af8e17f8f107d0fac8742638d1ec7a32f6607813ee4933f952a130",
+    "field": "counterparty_name",
+    "value": "Example Haulage Ltd",
+    "canonical_value": "\"Example Haulage Ltd\"",
+    "preimage": "c4a75f9e39af8e17f8f107d0fac8742638d1ec7a32f6607813ee4933f952a130|counterparty_name|\"Example Haulage Ltd\"",
+    "commitment": "8cbebe3fb9b3820f242325d84bd9724f17e6855800b22657e1674263a826cb0d",
+    "reveal_event": {
+      "kind": "event",
+      "id": "T-0003",
+      "event": "redaction_lifted",
+      "subject": "T-0002",
+      "occurred_on": "2030-07-01",
+      "recorded_at": "2030-07-01",
+      "field": "counterparty_name",
+      "value": "Example Haulage Ltd",
+      "salt": "c4a75f9e39af8e17f8f107d0fac8742638d1ec7a32f6607813ee4933f952a130"
+    },
+    "a_value_that_must_not_match": "Example Haulage Limited"
+  },
+  "merkle": {
+    "leaf_rule": "SHA-256(\"ledger-leaf:v2|\" + entry_hash)",
+    "node_rule": "SHA-256(\"ledger-node:v2|\" + left + \"|\" + right); an odd node at the end of a level moves up unchanged",
+    "empty_root": "f02d01370f1cc16270a203a96eb17e6490d04168df49cfac7b7e141833edb334",
+    "trees": [
+      {
+        "entry_hashes": [
+          "9ea4e2838eba2e0dce1165470e78c663591493d3640c7e355bffb4203d1d3863"
+        ],
+        "levels": [
+          [
+            "d8a52ac3d527012ec2d65e3606d98263a001b77f9123c3b3f6840c0113c2ee45"
+          ]
+        ],
+        "root": "d8a52ac3d527012ec2d65e3606d98263a001b77f9123c3b3f6840c0113c2ee45"
+      },
+      {
+        "entry_hashes": [
+          "9ea4e2838eba2e0dce1165470e78c663591493d3640c7e355bffb4203d1d3863",
+          "66806eb9843550aa18819195ed118a8f01ef47c4629d26bfdd31f6ec8962c68b"
+        ],
+        "levels": [
+          [
+            "d8a52ac3d527012ec2d65e3606d98263a001b77f9123c3b3f6840c0113c2ee45",
+            "1eb53ea77b48a3a3386cb463dcc77e930a211d9bad4f4305183c854b073e3ffc"
+          ],
+          [
+            "dde0531ae8ea76682a4c17e275b1505e97aa8769769ff3a9f331f2f29b3ef1ef"
+          ]
+        ],
+        "root": "dde0531ae8ea76682a4c17e275b1505e97aa8769769ff3a9f331f2f29b3ef1ef"
+      },
+      {
+        "entry_hashes": [
+          "9ea4e2838eba2e0dce1165470e78c663591493d3640c7e355bffb4203d1d3863",
+          "66806eb9843550aa18819195ed118a8f01ef47c4629d26bfdd31f6ec8962c68b",
+          "ccf4c7594152eded20584c34b3d3f463f6a4efba540fe045d9c8562c84379569"
+        ],
+        "levels": [
+          [
+            "d8a52ac3d527012ec2d65e3606d98263a001b77f9123c3b3f6840c0113c2ee45",
+            "1eb53ea77b48a3a3386cb463dcc77e930a211d9bad4f4305183c854b073e3ffc",
+            "3af00318919510b5a0f91856f813f1c5163d7b9eeb37f185f46e831dbbe5791c"
+          ],
+          [
+            "dde0531ae8ea76682a4c17e275b1505e97aa8769769ff3a9f331f2f29b3ef1ef",
+            "3af00318919510b5a0f91856f813f1c5163d7b9eeb37f185f46e831dbbe5791c"
+          ],
+          [
+            "04ed0848aa2331d61a93383644099ed57852de85a7a98a1f0f860ea12b106945"
+          ]
+        ],
+        "root": "04ed0848aa2331d61a93383644099ed57852de85a7a98a1f0f860ea12b106945"
+      },
+      {
+        "entry_hashes": [
+          "9ea4e2838eba2e0dce1165470e78c663591493d3640c7e355bffb4203d1d3863",
+          "66806eb9843550aa18819195ed118a8f01ef47c4629d26bfdd31f6ec8962c68b",
+          "ccf4c7594152eded20584c34b3d3f463f6a4efba540fe045d9c8562c84379569",
+          "afc9b028cf1daa93cf6e3758533b4dae36621bb0169ced221f1ba905d9fb5e61",
+          "35b755a3e681152a2e5708c64417157ff171d48ad81dcd788f720de5ef2d0d6a"
+        ],
+        "levels": [
+          [
+            "d8a52ac3d527012ec2d65e3606d98263a001b77f9123c3b3f6840c0113c2ee45",
+            "1eb53ea77b48a3a3386cb463dcc77e930a211d9bad4f4305183c854b073e3ffc",
+            "3af00318919510b5a0f91856f813f1c5163d7b9eeb37f185f46e831dbbe5791c",
+            "eaa455a6f3070638092f6a63d37bd9fdbc83fed953f080dfa81349caa875915e",
+            "451b413df397fc79eea86010e6b8f282ebc3b8c263b628360d1c673a1c5aaf8c"
+          ],
+          [
+            "dde0531ae8ea76682a4c17e275b1505e97aa8769769ff3a9f331f2f29b3ef1ef",
+            "8dddcbe924e2b2acaac3116a54e3a8b286e348efff9cc96f2eba1a8f81fcd30a",
+            "451b413df397fc79eea86010e6b8f282ebc3b8c263b628360d1c673a1c5aaf8c"
+          ],
+          [
+            "d1197c3ce5798a3545844fb872ca1226f1261c94fec32a5ff9339fe3197f961d",
+            "451b413df397fc79eea86010e6b8f282ebc3b8c263b628360d1c673a1c5aaf8c"
+          ],
+          [
+            "006ec6b1688240c6e26e53421b1ef6dded1f0f5677c64ee9da49f9f791790d5d"
+          ]
+        ],
+        "root": "006ec6b1688240c6e26e53421b1ef6dded1f0f5677c64ee9da49f9f791790d5d"
+      }
+    ],
+    "proofs": [
+      {
+        "leaf_count": 5,
+        "index": 0,
+        "entry_hash": "9ea4e2838eba2e0dce1165470e78c663591493d3640c7e355bffb4203d1d3863",
+        "proof": [
+          {
+            "hash": "1eb53ea77b48a3a3386cb463dcc77e930a211d9bad4f4305183c854b073e3ffc",
+            "left": false
+          },
+          {
+            "hash": "8dddcbe924e2b2acaac3116a54e3a8b286e348efff9cc96f2eba1a8f81fcd30a",
+            "left": false
+          },
+          {
+            "hash": "451b413df397fc79eea86010e6b8f282ebc3b8c263b628360d1c673a1c5aaf8c",
+            "left": false
+          }
+        ],
+        "root": "006ec6b1688240c6e26e53421b1ef6dded1f0f5677c64ee9da49f9f791790d5d"
+      },
+      {
+        "leaf_count": 5,
+        "index": 2,
+        "entry_hash": "ccf4c7594152eded20584c34b3d3f463f6a4efba540fe045d9c8562c84379569",
+        "proof": [
+          {
+            "hash": "eaa455a6f3070638092f6a63d37bd9fdbc83fed953f080dfa81349caa875915e",
+            "left": false
+          },
+          {
+            "hash": "dde0531ae8ea76682a4c17e275b1505e97aa8769769ff3a9f331f2f29b3ef1ef",
+            "left": true
+          },
+          {
+            "hash": "451b413df397fc79eea86010e6b8f282ebc3b8c263b628360d1c673a1c5aaf8c",
+            "left": false
+          }
+        ],
+        "root": "006ec6b1688240c6e26e53421b1ef6dded1f0f5677c64ee9da49f9f791790d5d"
+      },
+      {
+        "leaf_count": 5,
+        "index": 4,
+        "entry_hash": "35b755a3e681152a2e5708c64417157ff171d48ad81dcd788f720de5ef2d0d6a",
+        "proof": [
+          {
+            "hash": "d1197c3ce5798a3545844fb872ca1226f1261c94fec32a5ff9339fe3197f961d",
+            "left": true
+          }
+        ],
+        "root": "006ec6b1688240c6e26e53421b1ef6dded1f0f5677c64ee9da49f9f791790d5d"
+      }
+    ],
+    "proof_rule": "start from the leaf hash; for each step, node(step.hash, acc) if step.left else node(acc, step.hash)"
+  },
+  "root": {
+    "ledger_id": "test-vector-ledger",
+    "root": {
+      "seq": 1,
+      "date": "2030-07-02",
+      "first_index": 0,
+      "entry_count": 4,
+      "entries_root": "2b04df023897d0eff63678537e1e7fdcfd65b9a9be7979abd8ae9c7bc46a0f9f",
+      "manifest": {
+        "files": {
+          "data/meta.json": "3391fadc218dd7c896b5d0fe38f9400e9f0d2f52a605ff3271623fbc18087bbb",
+          "data/plan.json": "c4c2ca3e2332db01fba8dac9b84a7788dcfb006ffd71cea41500dab2a443a92b",
+          "data/outcomes.json": "26e5b810ab826d044234883b9dad21dd3165f9d93ae682282d63b53429bbbd70",
+          "data/attestations.json": "8bf43a077a3b2436e3a058e74d521d378387d5cce3557f2c5c8bd8a95efed21e",
+          "data/flags.json": "d095e43f5d65b19e6f4c2f9fc33954a5d06f7844b76695adf43530ea518aa2e9"
+        },
+        "config_rules": "c1202ff4b78cbed204ddf13ded68799f72865259207dbd936082cef8d504e8a9"
+      },
+      "manifest_hash": "7029c88c84b1bf7a58ecd7040c7ca483b2558753fb412b8e53c7b4a5c838097b",
+      "prev_root_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "root_hash": "329190b6201227a06eecdec21b37333466cfbe271ee1e512ecfbb261c2bf8baa"
+    },
+    "message": "ledger-root:v2|test-vector-ledger|1|2030-07-02|0|4|2b04df023897d0eff63678537e1e7fdcfd65b9a9be7979abd8ae9c7bc46a0f9f|7029c88c84b1bf7a58ecd7040c7ca483b2558753fb412b8e53c7b4a5c838097b|0000000000000000000000000000000000000000000000000000000000000000",
+    "root_hash": "329190b6201227a06eecdec21b37333466cfbe271ee1e512ecfbb261c2bf8baa",
+    "key": {
+      "note": "RFC 8032 section 7.1 test key 1. The private half is public. Never trust it.",
+      "secret_seed_hex": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+      "public_key": "11qYAYKxCrfVS/7TyWQHOg7hcvPapiMlrwIaaPcHURo=",
+      "fingerprint": "21fe31dfa154a261626bf854046fd2271b7bed4b6abe45aa58877ef47f9721b9"
+    },
+    "signature": "UUfJN68quWKoPjdRo60aXXAacVJDVkRZ5wndEjht7AnoEUAQZMmmsHiPtwUhLGsGj0xq2x8VC/I+N4/16Dz7CA=="
+  },
+  "key_validity": {
+    "rule": "valid_from <= D and (no valid_to or D <= valid_to) and (no revoked_at or D < revoked_at)",
+    "key": {
+      "valid_from": "2030-01-01",
+      "valid_to": "2030-06-30",
+      "revoked_at": "2030-06-15"
+    },
+    "cases": [
+      [
+        "2029-12-31",
+        false
+      ],
+      [
+        "2030-01-01",
+        true
+      ],
+      [
+        "2030-06-14",
+        true
+      ],
+      [
+        "2030-06-15",
+        false
+      ],
+      [
+        "2030-06-30",
+        false
+      ],
+      [
+        "2030-07-01",
+        false
+      ]
+    ]
+  },
+  "checkpoint": {
+    "format": "ledger-checkpoint:v2",
+    "ledger_id": "test-vector-ledger",
+    "entry_count": 4,
+    "head_hash": "9957501a8ac09caf52054743d18fc0afadde81acf7476a793784b400fe0dc3d6",
+    "root_count": 1,
+    "head_root_hash": "329190b6201227a06eecdec21b37333466cfbe271ee1e512ecfbb261c2bf8baa",
+    "entries": [
+      [
+        "T-0001",
+        "2bd2c67645fb305f980d4800d3faf4d230c47f6da6b514b9a96e17d120afd153",
+        "7282e3a29676b1a78f0a2f20fb68089ebe1d2a0639a7465f8285eec85f74d75a"
+      ],
+      [
+        "T-0002",
+        "2ea35364dac8dcb3546313f038d80fa86618c3e2d85d5b3dd3d70a2e93f147ed",
+        "359a6b01749c7a1a3d1b729783046594e72e3a35de3e7447caeea2b9ad7dfd31"
+      ],
+      [
+        "T-0003",
+        "0e0d4ba92c63fc0006f9502e5c365ece5c223c34fb8c8fc08edadbd6e4295eaf",
+        "267b4b4665ec4c7272c1add03a5ffbf59ee177c6f59efe44f175efce093d4cb8"
+      ],
+      [
+        "T-0004",
+        "37fa85ebeeab5ec203bef497ebfaf6e8234869646d81e372b88b939ed8226fd3",
+        "9957501a8ac09caf52054743d18fc0afadde81acf7476a793784b400fe0dc3d6"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,189 @@
+[
+  {
+    "id": "FLG-0001",
+    "entry_id": "PL-00333",
+    "raised_at": "2022-02-26",
+    "category": "amount",
+    "note": "Contract value is higher than the tonnage in the tender summary implies.",
+    "status": "closed_upheld",
+    "response": "Agreed. Contract value amended by correction entry PL-00490.",
+    "closed_at": "2022-03-10",
+    "response_due": "2022-03-11"
+  },
+  {
+    "id": "FLG-0002",
+    "entry_id": "PL-00099",
+    "raised_at": "2022-02-02",
+    "category": "redaction",
+    "note": "The counterparty is a publicly listed company. Why is its name withheld?",
+    "status": "closed_not_upheld",
+    "response": "Redaction panel reviewed. Naming would identify a local subcontractor operating in a contested area. Review date kept.",
+    "closed_at": "2022-02-13",
+    "response_due": "2022-02-16"
+  },
+  {
+    "id": "FLG-0003",
+    "entry_id": "PL-00398",
+    "raised_at": "2022-03-07",
+    "category": "delivery",
+    "note": "Reported household count does not match the district register.",
+    "status": "closed_not_upheld",
+    "response": "The third-party monitor re-counted and matched the distribution report within 1%. The dispute was closed by entry PL-00634.",
+    "closed_at": "2022-03-24",
+    "response_due": "2022-03-21"
+  },
+  {
+    "id": "FLG-0004",
+    "entry_id": "PL-00444",
+    "raised_at": "2022-03-09",
+    "category": "delivery",
+    "note": "Community committee reports fewer households served than the distribution report states.",
+    "status": "responded",
+    "response": "Country office has asked the third-party monitor for a re-count. The dispute on this entry stays open until the monitor reports.",
+    "closed_at": null,
+    "response_due": "2022-03-23"
+  },
+  {
+    "id": "FLG-0005",
+    "entry_id": "PL-00690",
+    "raised_at": "2022-04-01",
+    "category": "delivery",
+    "note": "Local partner says the distribution reached fewer people than reported.",
+    "status": "closed_upheld",
+    "response": "Agreed. The monitor re-count found 10% fewer households served. The delivery was reduced by correction entry PL-00796 and the dispute was closed by entry PL-00798.",
+    "closed_at": "2022-04-22",
+    "response_due": "2022-04-15"
+  },
+  {
+    "id": "FLG-0006",
+    "entry_id": "PL-00508",
+    "raised_at": "2022-03-18",
+    "category": "delivery",
+    "note": "Reported household count does not match the district register.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-01"
+  },
+  {
+    "id": "FLG-0007",
+    "entry_id": "PL-00531",
+    "raised_at": "2022-03-19",
+    "category": "delivery",
+    "note": "Community committee reports fewer households served than the distribution report states.",
+    "status": "responded",
+    "response": "Country office has asked the third-party monitor for a re-count. The dispute on this entry stays open until the monitor reports.",
+    "closed_at": null,
+    "response_due": "2022-04-01"
+  },
+  {
+    "id": "FLG-0008",
+    "entry_id": "PL-00549",
+    "raised_at": "2022-03-23",
+    "category": "delivery",
+    "note": "Local partner says the distribution did not take place on the reported date.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-06"
+  },
+  {
+    "id": "FLG-0009",
+    "entry_id": "PL-00615",
+    "raised_at": "2022-03-25",
+    "category": "delivery",
+    "note": "Reported household count does not match the district register.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-08"
+  },
+  {
+    "id": "FLG-0010",
+    "entry_id": "PL-00616",
+    "raised_at": "2022-03-29",
+    "category": "delivery",
+    "note": "Community committee reports fewer households served than the distribution report states.",
+    "status": "responded",
+    "response": "Country office has asked the third-party monitor for a re-count. The dispute on this entry stays open until the monitor reports.",
+    "closed_at": null,
+    "response_due": "2022-04-12"
+  },
+  {
+    "id": "FLG-0011",
+    "entry_id": "PL-00693",
+    "raised_at": "2022-04-02",
+    "category": "delivery",
+    "note": "Local partner says the distribution did not take place on the reported date.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-15"
+  },
+  {
+    "id": "FLG-0012",
+    "entry_id": "PL-00649",
+    "raised_at": "2022-03-30",
+    "category": "delivery",
+    "note": "Reported household count does not match the district register.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-13"
+  },
+  {
+    "id": "FLG-0013",
+    "entry_id": "PL-00657",
+    "raised_at": "2022-04-05",
+    "category": "delivery",
+    "note": "Community committee reports fewer households served than the distribution report states.",
+    "status": "responded",
+    "response": "Country office has asked the third-party monitor for a re-count. The dispute on this entry stays open until the monitor reports.",
+    "closed_at": null,
+    "response_due": "2022-04-19"
+  },
+  {
+    "id": "FLG-0014",
+    "entry_id": "PL-00788",
+    "raised_at": "2022-04-24",
+    "category": "delivery",
+    "note": "Local partner says the distribution did not take place on the reported date.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-05-06"
+  },
+  {
+    "id": "FLG-0015",
+    "entry_id": "PL-00823",
+    "raised_at": "2022-05-01",
+    "category": "delivery",
+    "note": "Reported household count does not match the district register.",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-05-13"
+  },
+  {
+    "id": "FLG-0016",
+    "entry_id": "PL-00606",
+    "raised_at": "2022-03-24",
+    "category": "other",
+    "note": "Is the lost stock insured, and is recovery being pursued?",
+    "status": "open",
+    "response": null,
+    "closed_at": null,
+    "response_due": "2022-04-07"
+  },
+  {
+    "id": "FLG-0017",
+    "entry_id": "PL-00239",
+    "raised_at": "2022-02-19",
+    "category": "duplicate",
+    "note": "Looks like the same amount paid twice to the same provider category in one week.",
+    "status": "closed_not_upheld",
+    "response": "Two separate transfer cycles. Both payment advices are attached as evidence.",
+    "closed_at": "2022-02-27",
+    "response_due": "2022-03-04"
+  }
+]

@@ -1,0 +1,480 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Ledger entries",
+  "description": "The append-only log, in the order entries were recorded. Each item is an envelope around content that never changes. Things that change are recorded as later entries.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/entry"
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "prev_hash",
+        "content_hash",
+        "hash"
+      ],
+      "additionalProperties": false,
+      "oneOf": [
+        {
+          "required": [
+            "content"
+          ]
+        },
+        {
+          "required": [
+            "withdrawn"
+          ]
+        }
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Stable entry identifier. Equal to content.id.",
+          "minLength": 1
+        },
+        "prev_hash": {
+          "type": "string",
+          "description": "Hash of the entry before. 64 zeros for the first entry.",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "content_hash": {
+          "type": "string",
+          "description": "SHA-256 of the canonical JSON of content.",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "hash": {
+          "type": "string",
+          "description": "SHA-256(prev_hash + content_hash).",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "content": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/transaction"
+            },
+            {
+              "$ref": "#/$defs/event"
+            }
+          ]
+        },
+        "withdrawn": {
+          "type": "object",
+          "required": [
+            "by"
+          ],
+          "description": "Present instead of content when the content has been taken down. The hashes stay, so the chain still verifies.",
+          "properties": {
+            "by": {
+              "type": "string",
+              "description": "id of the content_withdrawn event."
+            },
+            "on": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Date of that event.",
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      }
+    },
+    "transaction": {
+      "type": "object",
+      "description": "Money at one stage of the trace chain.",
+      "required": [
+        "kind",
+        "id",
+        "stage",
+        "occurred_on",
+        "recorded_at",
+        "parents",
+        "amount",
+        "original_currency",
+        "original_amount",
+        "fx_rate",
+        "budget_line",
+        "country",
+        "admin1_region",
+        "programme",
+        "modality",
+        "counterparty_category",
+        "counterparty_name",
+        "evidence",
+        "redactions",
+        "corrects"
+      ],
+      "properties": {
+        "kind": {
+          "const": "transaction"
+        },
+        "id": {
+          "type": "string",
+          "description": "Stable entry identifier.",
+          "minLength": 1
+        },
+        "stage": {
+          "enum": [
+            "pledge",
+            "receipt",
+            "allocation",
+            "commitment",
+            "disbursement",
+            "delivery",
+            "loss",
+            "verification"
+          ],
+          "description": "Stage in the trace chain. A loss is its own recorded fact."
+        },
+        "occurred_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "When it happened: YYYY-MM-DD, or YYYY-MM where a timing rule coarsens it, or null where it is withheld.",
+          "pattern": "^\\d{4}-\\d{2}(-\\d{2})?$"
+        },
+        "recorded_at": {
+          "type": "string",
+          "description": "The UTC day the entry entered the log. Never earlier than the entry before it.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "parents": {
+          "type": "array",
+          "description": "Earlier transactions this one draws on, with the amount drawn from each. Where there is at least one, the amounts add up to amount.",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "amount"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "amount": {
+                "type": "integer"
+              }
+            }
+          }
+        },
+        "amount": {
+          "type": "integer",
+          "description": "Minor units of the base currency. Negative only on corrections."
+        },
+        "original_currency": {
+          "type": "string",
+          "description": "Currency the amount was originally in.",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "original_amount": {
+          "type": "integer",
+          "description": "Minor units of original_currency."
+        },
+        "fx_rate": {
+          "type": "string",
+          "description": "Base currency per one unit of the original currency, as a decimal string.",
+          "pattern": "^\\d+(\\.\\d+)?$"
+        },
+        "budget_line": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Budget line key from config.json. null while money is pooled."
+        },
+        "country": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Country code from data/plan.json."
+        },
+        "admin1_region": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "First-level region. null when not applicable or withheld."
+        },
+        "programme": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Programme or overhead sub-category."
+        },
+        "modality": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Modality key from config.json."
+        },
+        "counterparty_category": {
+          "type": "string",
+          "description": "Always published."
+        },
+        "counterparty_name": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "null when not applicable or withheld (see redactions)."
+        },
+        "evidence": {
+          "type": "array",
+          "description": "Documents known when the entry was recorded. Later ones arrive as evidence_added events.",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "redactions": {
+          "type": "array",
+          "description": "One item for every withheld field.",
+          "items": {
+            "type": "object",
+            "required": [
+              "field",
+              "code",
+              "commitment"
+            ],
+            "properties": {
+              "field": {
+                "type": "string",
+                "description": "Name of the withheld field."
+              },
+              "code": {
+                "type": "string",
+                "description": "Reason code from the config.json rule catalogue."
+              },
+              "review_date": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Next review date. null for a standing rule.",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "commitment": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "SHA-256(salt + \"|\" + field + \"|\" + canonical JSON of the withheld value). Required where the rule has committed: true.",
+                "pattern": "^[0-9a-f]{64}$"
+              }
+            }
+          }
+        },
+        "corrects": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Set on correction entries: the earlier entry this one amends."
+        },
+        "replaces": {
+          "type": "string",
+          "description": "Set on a re-issued entry: the withdrawn entry it stands in for."
+        },
+        "donor": {
+          "type": "string",
+          "description": "Pledges and receipts: donor label."
+        },
+        "tranche": {
+          "type": "integer",
+          "description": "Receipts: tranche number."
+        },
+        "payment_due": {
+          "type": "string",
+          "description": "Commitments: the date payment is due. Lateness is derived from it.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "loss_reason": {
+          "type": "string",
+          "description": "Losses: reason, when published."
+        },
+        "transfer_value": {
+          "type": "integer",
+          "description": "Deliveries: value that reached recipients, in minor units."
+        },
+        "person_months": {
+          "type": "integer",
+          "description": "Deliveries: people multiplied by months of assistance."
+        },
+        "months_covered": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "people_per_month": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "note": {
+          "type": "string",
+          "description": "Free-text note."
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "description": "Something that happened to an earlier entry. The earlier entry itself is never edited.",
+      "required": [
+        "kind",
+        "id",
+        "event",
+        "subject",
+        "occurred_on",
+        "recorded_at"
+      ],
+      "properties": {
+        "kind": {
+          "const": "event"
+        },
+        "id": {
+          "type": "string",
+          "description": "Stable entry identifier.",
+          "minLength": 1
+        },
+        "event": {
+          "enum": [
+            "evidence_added",
+            "dispute_opened",
+            "dispute_closed",
+            "redaction_lifted",
+            "content_withdrawn"
+          ]
+        },
+        "subject": {
+          "type": "string",
+          "description": "id of the earlier entry this is about."
+        },
+        "occurred_on": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "recorded_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "evidence": {
+          "type": "array",
+          "description": "evidence_added: the documents.",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          }
+        },
+        "reason": {
+          "type": "string",
+          "description": "dispute_opened, content_withdrawn: why."
+        },
+        "flag": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "dispute_opened: id in data/flags.json, if the dispute came from a public flag."
+        },
+        "dispute": {
+          "type": "string",
+          "description": "dispute_closed: id of the dispute_opened event."
+        },
+        "outcome": {
+          "enum": [
+            "upheld",
+            "partly_upheld",
+            "not_upheld",
+            "withdrawn"
+          ],
+          "description": "dispute_closed: how it ended."
+        },
+        "correction": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "dispute_closed: id of the correction entry, if one was made."
+        },
+        "field": {
+          "type": "string",
+          "description": "redaction_lifted: the field revealed."
+        },
+        "value": {
+          "description": "redaction_lifted: the revealed value."
+        },
+        "salt": {
+          "type": "string",
+          "description": "redaction_lifted: the salt used in the commitment, 32 bytes as hex.",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "replaced_by": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "content_withdrawn: id of the re-issued entry, if there is one."
+        },
+        "note": {
+          "type": "string",
+          "description": "Free-text note."
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "id",
+        "type",
+        "document_hash"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Evidence identifier."
+        },
+        "type": {
+          "type": "string",
+          "description": "Kind of document."
+        },
+        "issued_by": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Who issued it."
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Document date."
+        },
+        "document_hash": {
+          "type": "string",
+          "description": "SHA-256 of the document.",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "public_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Where the document can be read, if public."
+        },
+        "withheld_reason": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Why the document itself is not public."
+        }
+      }
+    }
+  }
+}

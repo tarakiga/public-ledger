@@ -1,0 +1,143 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Signed roots",
+  "description": "One item per day on which entries were recorded, oldest first. Each covers the entries recorded on its date, and each is chained to the one before.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "seq",
+      "date",
+      "first_index",
+      "entry_count",
+      "entries_root",
+      "manifest",
+      "manifest_hash",
+      "prev_root_hash",
+      "root_hash",
+      "agency_signature",
+      "witness_signatures"
+    ],
+    "properties": {
+      "seq": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Position in this list, from 1."
+      },
+      "date": {
+        "type": "string",
+        "description": "The recorded_at date of the entries covered.",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "first_index": {
+        "type": "integer",
+        "minimum": 0,
+        "description": "Zero-based position of the first entry covered."
+      },
+      "entry_count": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "entries_root": {
+        "type": "string",
+        "description": "Merkle root of the entry hashes covered.",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "manifest": {
+        "type": "object",
+        "required": [
+          "files",
+          "config_rules"
+        ],
+        "description": "The other published files as they stood when this root was signed.",
+        "properties": {
+          "files": {
+            "type": "object",
+            "description": "path: SHA-256 of the file bytes."
+          },
+          "config_rules": {
+            "type": "string",
+            "description": "SHA-256 of the canonical JSON of the rule-bearing sections of config.json.",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      },
+      "manifest_hash": {
+        "type": "string",
+        "description": "SHA-256 of the canonical JSON of manifest.",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "prev_root_hash": {
+        "type": "string",
+        "description": "root_hash of the root before. 64 zeros for the first.",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "root_hash": {
+        "type": "string",
+        "description": "SHA-256 of the root message. This is what is signed.",
+        "pattern": "^[0-9a-f]{64}$"
+      },
+      "agency_signature": {
+        "type": [
+          "object",
+          "null"
+        ],
+        "required": [
+          "key_id",
+          "signature"
+        ],
+        "properties": {
+          "key_id": {
+            "type": "string"
+          },
+          "signature": {
+            "type": "string",
+            "description": "Ed25519 signature of the root message, base64.",
+            "pattern": "^[A-Za-z0-9+/_-]+={0,2}$"
+          },
+          "signed_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          }
+        }
+      },
+      "witness_signatures": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "key_id",
+            "signature"
+          ],
+          "properties": {
+            "key_id": {
+              "type": "string"
+            },
+            "signature": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9+/_-]+={0,2}$"
+            },
+            "signed_at": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+            }
+          }
+        }
+      },
+      "mirrors_confirmed": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "description": "Public mirrors the publisher says hold this root. Not signed."
+      }
+    }
+  }
+}

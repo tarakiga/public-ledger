@@ -1,0 +1,892 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Site configuration",
+  "description": "Everything specific to the organisation and the appeal that is not ledger data. Edit this file to adopt the site; no code changes are needed.",
+  "type": "object",
+  "required": [
+    "ledger",
+    "site",
+    "currency",
+    "appeal",
+    "vocabularies",
+    "keys"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "description": "Version of this configuration format."
+    },
+    "ledger": {
+      "type": "object",
+      "required": [
+        "id",
+        "format"
+      ],
+      "description": "Identity of the ledger.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Identifier of this ledger. It is part of every signed root message, so a root cannot be replayed in another ledger. Never change it once roots are signed.",
+          "pattern": "^[^|]+$"
+        },
+        "format": {
+          "const": "v2",
+          "description": "Ledger format version (SPEC.md)."
+        }
+      }
+    },
+    "site": {
+      "type": "object",
+      "required": [
+        "name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "Site name shown in the masthead and the page title.",
+          "minLength": 1
+        },
+        "slug": {
+          "type": "string",
+          "description": "Short name used in download file names."
+        },
+        "tagline": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Masthead tagline. Placeholders: {sought} {people} {people_long} {countries} {month} {months} {as_of} {name}."
+        },
+        "notice": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Banner text at the top of every page. null hides the banner."
+        },
+        "footer": {
+          "type": "array",
+          "description": "Footer paragraphs.",
+          "items": {
+            "type": "string"
+          }
+        },
+        "logo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Path or URL of a logo image, relative to index.html. null shows the name only."
+        },
+        "data_note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Sentence appended to the note on how to read a trace."
+        },
+        "synthetic_name_note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Short marker shown beside counterparty and attestor names when they are invented. null for real data."
+        },
+        "default_country": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Country code the Countries link opens first."
+        }
+      }
+    },
+    "locale": {
+      "type": "string",
+      "description": "BCP 47 locale for the page language and month names."
+    },
+    "number_locale": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "BCP 47 locale for number formatting, if different from locale."
+    },
+    "currency": {
+      "type": "object",
+      "required": [
+        "code",
+        "exponent"
+      ],
+      "description": "The base currency. Every amount in the ledger, the plan and the outcomes file is a whole number of minor units of this currency.",
+      "properties": {
+        "code": {
+          "type": "string",
+          "description": "ISO 4217 code of the base currency.",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "exponent": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Decimal places of the minor unit: 2 where 100 minor units make one major unit, 0 where the currency has no minor unit."
+        },
+        "minor_unit": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Wording for the split of one currency unit. Omit to show percentages.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Plural name of the minor unit."
+            },
+            "symbol": {
+              "type": "string",
+              "description": "Short suffix."
+            }
+          }
+        }
+      }
+    },
+    "theme": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Colour tokens that override the CSS custom properties in assets/app.css, without the leading dashes (accent, focus, slate, amber, red, bg, surface, sunk, ink, ink2, ink3, rule, rule2, banner, banner-ink).",
+      "properties": {
+        "light": {
+          "type": "object"
+        },
+        "dark": {
+          "type": "object"
+        }
+      }
+    },
+    "appeal": {
+      "type": "object",
+      "required": [
+        "start",
+        "duration_months"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Name of the appeal."
+        },
+        "start": {
+          "type": "string",
+          "description": "First day of the appeal period.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "duration_months": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "Length of the appeal period in months."
+        },
+        "summary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Opening sentence of the headline page. Same placeholders as site.tagline."
+        }
+      }
+    },
+    "labels": {
+      "type": "object",
+      "properties": {
+        "publisher": {
+          "type": "string",
+          "description": "How the publishing organisation is referred to in running text, for example \"the agency\"."
+        },
+        "people_in_need": {
+          "type": "string",
+          "description": "Label for the target population figure."
+        },
+        "phase_scale": {
+          "type": "string",
+          "description": "Column heading for the food-security phase table."
+        },
+        "target_population": {
+          "type": "string",
+          "description": "Label for the phases that make up the target population."
+        },
+        "funnel": {
+          "type": "object",
+          "description": "Row labels of the headline funnel: sought, pledged, received, allocated, committed, disbursed, delivered, verified."
+        }
+      }
+    },
+    "vocabularies": {
+      "type": "object",
+      "required": [
+        "budget_lines",
+        "regions",
+        "modalities",
+        "stages",
+        "statuses"
+      ],
+      "properties": {
+        "budget_lines": {
+          "type": "array",
+          "description": "Budget lines. kind says whether the line funds assistance that reaches people (transfer) or the cost of running the operation (overhead).",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label",
+              "kind"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              },
+              "kind": {
+                "enum": [
+                  "transfer",
+                  "overhead"
+                ]
+              },
+              "reach_label": {
+                "type": "string",
+                "description": "Transfer lines: label for the value that reached people."
+              },
+              "reach_note": {
+                "type": "string",
+                "description": "Transfer lines: short explanation."
+              },
+              "split_label": {
+                "type": "string",
+                "description": "Overhead lines: label in the split of one currency unit."
+              },
+              "split_note": {
+                "type": "string",
+                "description": "Overhead lines: short explanation."
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Note shown under the line on the overhead page."
+              }
+            }
+          }
+        },
+        "regions": {
+          "type": "array",
+          "description": "Regions that countries are grouped into.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        },
+        "modalities": {
+          "type": "array",
+          "description": "Forms of assistance.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        },
+        "stages": {
+          "type": "array",
+          "description": "Labels for the eight fixed stage keys: pledge, receipt, allocation, commitment, disbursement, delivery, loss, verification.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        },
+        "events": {
+          "type": "array",
+          "description": "Labels for the five fixed event keys: evidence_added, dispute_opened, dispute_closed, redaction_lifted, content_withdrawn.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        },
+        "statuses": {
+          "type": "array",
+          "description": "Labels and drawing hints for statuses. No entry stores a status; the site derives it from the log by the rules in SPEC.md. group \"delivery\" must contain the six fixed keys planned, transit, claimed, verified, disputed, writtenoff (used for amounts in roll-ups). group \"upstream\" holds the states of entries before payment; amount_status optionally maps one onto a delivery status for filtering.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label",
+              "group"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              },
+              "group": {
+                "enum": [
+                  "upstream",
+                  "delivery"
+                ]
+              },
+              "glyph": {
+                "enum": [
+                  "ring",
+                  "ring-dot",
+                  "square",
+                  "square-dot",
+                  "dashed-ring",
+                  "half",
+                  "disc",
+                  "check",
+                  "warning",
+                  "cross-box"
+                ]
+              },
+              "tone": {
+                "enum": [
+                  "ink3",
+                  "slate",
+                  "accent",
+                  "amber",
+                  "red"
+                ]
+              },
+              "fill": {
+                "enum": [
+                  "outline",
+                  "hatch",
+                  "solid",
+                  "cross",
+                  "dots"
+                ]
+              },
+              "amount_status": {
+                "enum": [
+                  "planned",
+                  "transit",
+                  "claimed",
+                  "verified",
+                  "disputed",
+                  "writtenoff"
+                ]
+              },
+              "description": {
+                "type": "string",
+                "description": "One-line meaning."
+              }
+            }
+          }
+        },
+        "context_tags": {
+          "type": "array",
+          "description": "Context tags that can be attached to a country.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        }
+      }
+    },
+    "redaction_rules": {
+      "type": "array",
+      "description": "Catalogue of redaction rules. Entries refer to these by code.",
+      "items": {
+        "type": "object",
+        "required": [
+          "code",
+          "field",
+          "reason",
+          "committed"
+        ],
+        "properties": {
+          "code": {
+            "type": "string",
+            "description": "Reason code."
+          },
+          "field": {
+            "type": "string",
+            "description": "Field the rule applies to."
+          },
+          "data": {
+            "type": "string",
+            "description": "Kind of data, for grouping."
+          },
+          "committed": {
+            "type": "boolean",
+            "description": "true if the rule withholds a single value of the entry, which must then carry a commitment so the value can be checked when it is revealed. false for standing rules about data the ledger never holds."
+          },
+          "reason": {
+            "type": "string",
+            "description": "Why the field is withheld."
+          },
+          "review": {
+            "type": "string",
+            "description": "When the redaction is reviewed."
+          }
+        }
+      }
+    },
+    "redaction_review_note": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "How redactions are reviewed."
+    },
+    "overhead": {
+      "type": "object",
+      "properties": {
+        "intro": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Sentence added to the overhead page introduction."
+        },
+        "commentary": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Commentary shown under the overhead figures."
+        },
+        "indirect_rate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d+(\\.\\d+)?$",
+          "description": "Standard indirect cost rate as a fraction of receipts, as a decimal string (\"0.065\" is 6.5%). null hides the comparison."
+        },
+        "classification_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "response_target_working_days": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "categories": {
+          "type": "array",
+          "description": "Flag categories.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              }
+            }
+          }
+        },
+        "statuses": {
+          "type": "array",
+          "description": "Flag statuses. state drives the response clock and the register totals.",
+          "items": {
+            "type": "object",
+            "required": [
+              "key",
+              "label",
+              "state"
+            ],
+            "properties": {
+              "key": {
+                "type": "string",
+                "description": "Stable key used in the data files.",
+                "minLength": 1
+              },
+              "label": {
+                "type": "string",
+                "description": "Text shown to readers."
+              },
+              "state": {
+                "enum": [
+                  "open",
+                  "responded",
+                  "closed"
+                ]
+              },
+              "upheld": {
+                "type": "boolean"
+              }
+            }
+          }
+        },
+        "submit": {
+          "type": "object",
+          "required": [
+            "mode"
+          ],
+          "description": "How a reader raises a flag.",
+          "properties": {
+            "mode": {
+              "enum": [
+                "local",
+                "github-issues",
+                "endpoint"
+              ],
+              "description": "local: kept in the page only, not saved. github-issues: opens a prefilled new issue on repository. endpoint: POSTs JSON to url."
+            },
+            "repository": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "owner/name of the GitHub repository, for github-issues."
+            },
+            "labels": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "HTTPS endpoint, for endpoint mode."
+            }
+          }
+        }
+      }
+    },
+    "integrity": {
+      "type": "object",
+      "properties": {
+        "signature_algorithm": {
+          "enum": [
+            "Ed25519"
+          ]
+        },
+        "witness_policy": {
+          "type": "object",
+          "required": [
+            "required",
+            "within_days"
+          ],
+          "description": "How many valid witness co-signatures every signed root must have, and how many days after its date they may arrive. The verifier fails a root that is older than the window and has fewer.",
+          "properties": {
+            "required": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "within_days": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "mirrors_expected": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "key_publication": {
+          "type": "array",
+          "description": "Places outside this site where the key fingerprints are published, so readers can compare them.",
+          "items": {
+            "type": "object",
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "description": "Where, in words."
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "description": "Link, if there is one."
+              }
+            }
+          }
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Note shown under the signed roots table."
+        }
+      }
+    },
+    "keys": {
+      "type": "array",
+      "description": "Public keys only: every key that has ever signed a root, including retired ones.",
+      "items": {
+        "$ref": "#/$defs/key"
+      }
+    },
+    "links": {
+      "type": "object",
+      "properties": {
+        "repository": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "URL of the source repository."
+        },
+        "code_licence": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Licence for the code.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Licence name."
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Link to the licence text."
+            }
+          }
+        },
+        "data_licence": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "description": "Licence for the data.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "description": "Licence name."
+            },
+            "url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Link to the licence text."
+            }
+          }
+        },
+        "contact": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Contact URL or mailto: link."
+        }
+      }
+    },
+    "api": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "base_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Base URL of a read API. null hides the API example."
+        }
+      }
+    },
+    "open_data": {
+      "type": "object",
+      "properties": {
+        "repository_contents": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "update_frequency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "changelog": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "date",
+              "text"
+            ],
+            "properties": {
+              "date": {
+                "type": "string",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              "text": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "key": {
+      "type": "object",
+      "required": [
+        "id",
+        "role",
+        "public_key",
+        "valid_from"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Key id used in data/roots.json.",
+          "minLength": 1
+        },
+        "role": {
+          "enum": [
+            "agency",
+            "witness"
+          ],
+          "description": "agency: the publisher. witness: an independent party that co-signs."
+        },
+        "name": {
+          "type": "string",
+          "description": "Who holds the key."
+        },
+        "public_key": {
+          "type": "string",
+          "description": "Raw 32-byte Ed25519 public key, base64.",
+          "pattern": "^[A-Za-z0-9+/_-]+={0,2}$"
+        },
+        "valid_from": {
+          "type": "string",
+          "description": "First root date this key may sign.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "valid_to": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Last root date this key may sign. null while it is in use.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "revoked_at": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "If set, the key is not valid for roots dated on or after this day.",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dataset metadata",
+  "type": "object",
+  "required": [
+    "format",
+    "ledger_id",
+    "as_of",
+    "entry_count",
+    "head_hash"
+  ],
+  "properties": {
+    "format": {
+      "const": "v2"
+    },
+    "ledger_id": {
+      "type": "string",
+      "description": "Must equal ledger.id in config.json."
+    },
+    "dataset": {
+      "type": "string",
+      "description": "Label for this dataset."
+    },
+    "synthetic": {
+      "type": "boolean",
+      "description": "true if the dataset is invented."
+    },
+    "as_of": {
+      "type": "string",
+      "description": "Reporting date. Everything on the site is stated as of this date. Not earlier than the latest root.",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "head_hash": {
+      "type": "string",
+      "description": "Hash of the last entry in the log.",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

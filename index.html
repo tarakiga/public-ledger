@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<!-- No inline script or style is used. If config.json sets flags.submit.mode to "endpoint", add that origin to connect-src; a remote logo needs its origin in img-src. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Public ledger</title>
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<!-- App shell only. Every name, figure, date and label on this site comes from config.json and data/*.json. -->
+<div class="banner" id="banner" role="note" hidden></div>
+<svg class="defs-holder" width="0" height="0" aria-hidden="true" focusable="false"><defs id="defs"></defs></svg>
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-top">
+      <a class="brand" id="brand" href="#/headline"></a>
+      <button class="btn sm" id="themeBtn" type="button">Theme: auto</button>
+    </div>
+    <nav class="main" aria-label="Sections" id="nav"></nav>
+  </div>
+</header>
+<div class="fbar" id="fbar" hidden><div class="wrap" id="fbarIn"></div></div>
+<div class="wrap" id="alerts" role="alert" hidden></div>
+<main><div class="wrap" id="view" tabindex="-1">
+  <div class="state" id="bootState" role="status"><h1>Loading the public record</h1><p class="dim">Fetching the configuration and data files.</p></div>
+  <noscript><div class="state"><h1>JavaScript is needed</h1><p>This site rebuilds every figure in your browser from the published data files, so it needs JavaScript. The raw files are in the data folder beside this page.</p></div></noscript>
+</div></main>
+<footer><div class="wrap" id="footer"></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="assets/boot.js"></script>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Attestation register",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "date",
+      "attestor"
+    ],
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "date": {
+        "type": "string",
+        "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+      },
+      "attestor": {
+        "type": "string",
+        "description": "Who carried out the check."
+      },
+      "scope": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "What was checked."
+      },
+      "sample_size": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "Sample, in words."
+      },
+      "finding": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "management_response": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "response_overdue": {
+        "type": "boolean"
+      },
+      "signed_root": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "description": "root_hash of the signed root the attestor checked against.",
+        "pattern": "^[0-9a-f]{64}$"
+      }
+    }
+  }
+}
